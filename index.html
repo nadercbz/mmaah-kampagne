@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Mmaah! Kampagne</title>
+<meta name="description" content="Mmaah Kampagnen Strategie: alle Versionen auf einen Blick.">
+<link rel="icon" href="img/logo.svg">
+<style>
+@font-face{font-family:"Archivo";src:url("archivo.woff2") format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:"Archivo";src:url("archivo-ext.woff2") format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap;unicode-range:U+0100-02AF,U+1E00-1EFF,U+20A0-20C0}
+@font-face{font-family:"Instrument Serif";src:url("instrument-italic.woff2") format("woff2");font-style:italic;font-display:swap}
+@font-face{font-family:"Geist";src:url("geist.woff2") format("woff2");font-weight:100 900;font-display:swap}
+:root{--o:#ff4005;--p:#4f0423;--pt:#2e0214;--n:#1b010c;--b:#3b8bff;--g:#fde233;--c:#fcfaf7;--rand:clamp(16px,4.4vw,72px)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--n);color:var(--c);font-family:"Geist",system-ui,sans-serif;min-height:100svh;display:flex;flex-direction:column}
+img{display:block;max-width:100%}
+.d{font-family:"Archivo",Impact,sans-serif;font-weight:900;font-stretch:118%;text-transform:uppercase;line-height:.86;letter-spacing:-.025em}
+.mono{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+header{padding:clamp(22px,3vw,40px) var(--rand) 0;display:flex;justify-content:space-between;align-items:flex-start;gap:20px;flex-wrap:wrap}
+header img{width:clamp(110px,10vw,150px)}
+header .mono{opacity:.7;text-align:right;line-height:1.7}
+header .rechts{display:flex;align-items:center;gap:clamp(14px,2vw,28px)}
+header .showroom{opacity:1;line-height:1;display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:999px;background:var(--o);color:var(--c);text-decoration:none;font-size:13px;box-shadow:0 10px 24px rgba(255,64,5,.25);transition:transform .25s cubic-bezier(.2,.7,.2,1),background .2s,color .2s}
+header .showroom:hover,header .showroom:focus-visible{background:var(--g);color:var(--p);transform:translateY(-2px) rotate(-1.5deg)}
+header .showroom:focus-visible{outline:3px solid var(--c);outline-offset:3px}
+@media (max-width:640px){header .rechts>span{display:none}}
+.kopf{padding:clamp(28px,4vw,60px) var(--rand) clamp(20px,2.4vw,36px);display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
+.kopf h1{font-size:clamp(42px,6.4vw,118px)}
+.kopf p{font-size:clamp(16px,1.2vw,20px);max-width:30em;opacity:.85;line-height:1.45}
+.covers{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:clamp(12px,1.6vw,22px);padding:0 var(--rand) clamp(40px,6vw,90px);flex:1}
+.cover{position:relative;display:flex;flex-direction:column;justify-content:space-between;min-height:min(72svh,760px);border-radius:30px;overflow:hidden;text-decoration:none;color:inherit;padding:clamp(22px,2.6vw,40px);isolation:isolate;transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s}
+.cover:hover,.cover:focus-visible{transform:translateY(-8px) rotate(-.4deg);box-shadow:0 40px 80px rgba(0,0,0,.5)}
+.cover:focus-visible{outline:4px solid var(--g);outline-offset:4px}
+.cover .bild{position:absolute;z-index:-1;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.cover:hover .bild{transform:scale(1.06) rotate(-2deg)}
+.cover .oben{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.cover .nr{font-family:"Archivo",sans-serif;font-weight:900;font-stretch:118%;font-size:clamp(70px,8vw,140px);line-height:.8;opacity:.22}
+.cover .pill{background:var(--c);color:var(--p);border-radius:99px;padding:8px 14px}
+.cover h2{font-size:clamp(42px,4.5vw,88px);margin-top:auto;padding-top:24px;text-shadow:0 4px 24px rgba(27,1,12,.25)}
+.cover .unten{margin-top:18px;display:flex;justify-content:space-between;align-items:flex-end;gap:18px;flex-wrap:wrap}
+.cover .unten p{max-width:22em;font-size:15px;line-height:1.45;opacity:.9}
+.cover .los{flex:none;width:64px;height:64px;border-radius:50%;background:var(--c);color:var(--p);display:grid;place-items:center;font-size:28px;font-weight:800;transition:transform .4s}
+.cover:hover .los{transform:rotate(-45deg)}
+.c1{background:var(--p)}
+.c1 .bild{right:-16%;top:13%;width:86%}
+.c1 h2 .o{color:var(--o)}.c1 h2 .b{color:var(--b)}
+.c2{background:var(--o)}
+.c3{background:#120008;padding:0}
+.c3 .bild{inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;filter:saturate(1.05)}
+.c3::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(18,0,8,.25),transparent 30%,transparent 50%,rgba(18,0,8,.85))}
+.c3 .inhalt{display:flex;flex-direction:column;justify-content:space-between;height:100%;padding:clamp(22px,2.6vw,40px)}
+.c3 h2 .s{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;text-transform:none;letter-spacing:0;color:var(--o);display:block;font-size:.62em;line-height:1}
+.c3 .ki{position:absolute;right:16px;bottom:96px;font-size:10px;letter-spacing:.1em;text-transform:uppercase;opacity:.7}
+.c2 .bild{right:-14%;top:15%;width:74%}
+.c2 h2 .p{color:var(--p)}
+.c2 .pill{background:var(--p);color:var(--c)}
+.c2 .los{background:var(--p);color:var(--c)}
+.neu{position:absolute;top:clamp(80px,9vw,140px);right:clamp(22px,2.6vw,40px);width:clamp(96px,8vw,130px);aspect-ratio:1;border-radius:50%;background:var(--g);color:var(--p);display:grid;place-items:center;text-align:center;font-family:"Archivo",sans-serif;font-weight:900;font-stretch:115%;font-size:clamp(18px,1.6vw,24px);line-height:.95;transform:rotate(12deg);text-transform:uppercase}
+footer{padding:22px var(--rand);font-size:13px;opacity:.7;border-top:1px solid rgba(252,250,247,.12);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<header>
+  <img src="img/logo.svg" alt="Mmaah!">
+  <div class="rechts"><span class="mono">Kampagnen Strategie<br>Entwurf für Andreas &amp; Sebastian</span><a class="showroom mono" href="showroom/">Showroom <span aria-hidden="true">→</span></a></div>
+</header>
+<div class="kopf">
+  <div><span class="mono" style="color:var(--o)">Mmaah! Kampagne · Übersicht</span>
+  <h1 class="d" style="margin-top:14px">Drei Versionen.<br>Eine Kerbe.</h1></div>
+  <p>Wähle eine Version. Die Andreas Version baut Andreas' Ideen aus der Mail vom 27.11.2026 sauber aus. Version 2.0 denkt weiter mit neuen Mechaniken. Version 3.0 ist unverschämt: polarisierend, laut, mit Key Visuals aus Higgsfield.</p>
+</div>
+<main class="covers">
+  <a class="cover c1" href="v1/">
+    <img class="bild" src="img/tray.webp" alt="">
+    <div class="oben"><span class="nr">A</span><span class="pill mono">Andreas Version</span></div>
+    <h2 class="d">Sorry,<br><span class="o">Curry</span><br><span class="b">wurst.</span></h2>
+    <div class="unten"><p>Andreas' Input ausgebaut: Research, Plattform „Probier Mmaah was Neues!“, fünf Angles, Preis Rechner, Plakatwand, Social Formate, Rollout.</p><span class="los" aria-hidden="true">→</span></div>
+  </a>
+  <a class="cover c2" href="v2/">
+    <img class="bild" src="img/m_bulgogi.webp" alt="">
+    <span class="neu">Neu<br>gedacht</span>
+    <div class="oben"><span class="nr">2.0</span><span class="pill mono">Version 2.0</span></div>
+    <h2 class="d">Neu.<br><span class="p">Gier.</span></h2>
+    <div class="unten"><p>Weitergedacht: Mmaahntag gegen die Routine, Trennung per Chat, der ehrliche Bon, Live Plakate nach Uhrzeit und Wetter, das Debüt der 7 Member mit Photocards.</p><span class="los" aria-hidden="true">→</span></div>
+  </a>
+  <a class="cover c3" href="v3/">
+    <img class="bild" src="img/v3_gesicht_punk.webp" alt="">
+    <span class="neu" style="background:var(--o);color:var(--c)">Polari&shy;sierend</span>
+    <div class="inhalt">
+      <div class="oben"><span class="nr">3.0</span><span class="pill mono">Version 3.0</span></div>
+      <div>
+        <h2 class="d">Mmaah.<span class="s">Unverschämt.</span></h2>
+        <div class="unten"><p>Extrem kreativ und polarisierend: das Gesicht beim ersten Biss, Salz und Pfeffer in Ohnmacht, Update verfügbar, Mmaah Kino, der gelandete Bucket. Key Visuals aus Higgsfield.</p><span class="los" aria-hidden="true">→</span></div>
+      </div>
+    </div>
+  </a>
+</main>
+<footer><span>Mmaah! · Entwurf, nicht freigegeben</span><span>Preise: offizielle Karte 10.09.2026</span></footer>
+</body>
+</html>
