@@ -1,0 +1,738 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Mmaah! Andreas Version: Sorry, Fast Food.</title>
+<meta name="description" content="Kampagnen Strategie für Mmaah: die neue Fast Food Alternative. Research, Positionierung, fünf Angles, OOH und Social mit Beispielen.">
+<link rel="icon" href="../img/logo.svg">
+<style>
+@font-face{font-family:"Archivo";src:url("../archivo.woff2") format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:"Archivo";src:url("../archivo-ext.woff2") format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap;unicode-range:U+0100-02AF,U+1E00-1EFF,U+20A0-20C0}
+@font-face{font-family:"Geist";src:url("../geist.woff2") format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Black Han Sans";src:url("../blackhansans.woff2") format("woff2");font-display:swap}
+:root{--o:#ff4005;--p:#4f0423;--pt:#2e0214;--n:#1b010c;--b:#3b8bff;--g:#fde233;--c:#fcfaf7;--neb:#ebe6e8;
+--d:"Archivo",Impact,sans-serif;--t:"Geist",system-ui,sans-serif;--rand:clamp(16px,4.4vw,72px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--p);color:var(--c);font-family:var(--t);font-size:clamp(16px,1.15vw,19px);line-height:1.5;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.d{font-family:var(--d);font-weight:900;font-stretch:118%;text-transform:uppercase;line-height:.86;letter-spacing:-.025em}
+.kr{font-family:"Black Han Sans",var(--d)}
+.o{color:var(--o)}.b{color:var(--b)}.g{color:var(--g)}.w{color:var(--c)}.pl{color:var(--p)}
+.mono{font-family:var(--t);font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+section{position:relative;padding:clamp(80px,11vw,170px) var(--rand);overflow:clip}
+.wrap{max-width:1500px;margin:0 auto}
+.lead{font-size:clamp(19px,1.6vw,27px);line-height:1.38;max-width:34em}
+.klein{font-size:13px;opacity:.75;line-height:1.45}
+.tag{display:inline-block;padding:7px 14px;border-radius:99px;background:var(--c);color:var(--p)}
+.rv{opacity:0;transform:translateY(40px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.an{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+/* Nav */
+.nav{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:14px var(--rand);pointer-events:none}
+.nav>*{pointer-events:auto}
+.nav img{width:clamp(96px,9vw,130px)}.nav .links{display:flex;align-items:center;gap:10px}.nav .zurueck{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;background:rgba(27,1,12,.55);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-radius:99px;padding:9px 14px}.nav .zurueck:hover{background:var(--o)}
+.nav .menu{display:flex;gap:6px;background:rgba(27,1,12,.55);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-radius:99px;padding:5px}
+.nav .menu a{text-decoration:none;padding:8px 13px;border-radius:99px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.nav .menu a:hover,.nav .menu a.akt{background:var(--o)}
+@media (max-width:1280px){.nav .menu{display:none}}.nav .zurueck{white-space:nowrap}@media (max-width:620px){.nav .zurueck+.zurueck{display:none}}
+.fort{position:fixed;left:0;top:0;height:4px;background:var(--o);z-index:60;width:0}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding-top:110px;padding-bottom:clamp(30px,5vw,70px);background:var(--p)}
+.hero h1{font-size:clamp(64px,15.5vw,290px);position:relative;z-index:2}
+.hero .wechsel{display:block;position:relative;height:.92em;overflow:hidden}
+.hero .wechsel span{position:absolute;left:0;top:0;white-space:nowrap;transition:transform .55s cubic-bezier(.7,0,.2,1),opacity .55s}
+.hero .wechsel span.raus{transform:translateY(-105%);opacity:0}
+.hero .wechsel span.rein{transform:translateY(105%);opacity:0}
+.hero-bild{position:absolute;right:-3vw;top:7vh;width:min(48vw,820px);z-index:1;filter:drop-shadow(0 40px 60px rgba(0,0,0,.45));animation:schweb 7s ease-in-out infinite}
+@keyframes schweb{50%{transform:translateY(-14px) rotate(-1.2deg)}}
+.hero-unten{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-top:clamp(22px,3vw,40px);position:relative;z-index:2;flex-wrap:wrap}
+.hero-unten p{font-size:clamp(20px,2vw,34px);font-weight:700;max-width:16em;line-height:1.15}
+.siegel{width:clamp(120px,12vw,190px);margin-right:1vw;aspect-ratio:1;border-radius:50%;background:var(--g);color:var(--p);display:grid;place-items:center;text-align:center;transform:rotate(-10deg);flex:none;
+-webkit-mask:radial-gradient(circle at 50% 50%,#000 64%,transparent 65%) ,conic-gradient(#000 0 0);mask:none;clip-path:polygon(50% 0,57% 6%,65% 2%,70% 9%,78% 7%,81% 15%,89% 15%,90% 23%,97% 26%,95% 34%,100% 39%,96% 46%,100% 53%,95% 59%,98% 67%,91% 70%,91% 78%,83% 80%,80% 88%,72% 87%,67% 95%,60% 92%,53% 99%,46% 93%,39% 98%,33% 92%,25% 95%,21% 87%,13% 87%,11% 79%,3% 76%,6% 68%,0 62%,5% 55%,1% 48%,6% 41%,2% 33%,9% 29%,9% 21%,17% 19%,19% 11%,27% 11%,31% 3%,39% 7%,45% 1%)}
+.siegel b{font-family:var(--d);font-weight:900;font-stretch:110%;font-size:clamp(30px,3.2vw,52px);line-height:.9;display:block}
+.siegel small{font-weight:700;font-size:clamp(11px,1vw,15px);text-transform:uppercase;letter-spacing:.06em}
+.hero .mono{position:absolute;top:96px;left:var(--rand);z-index:2;opacity:.8}
+@media (max-width:760px){.hero-bild{width:118vw;right:-28vw;top:24vh;opacity:.9}}
+
+/* Brief */
+.brief{background:var(--c);color:var(--p)}
+.brief-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(30px,6vw,110px);align-items:start}
+.brief h2{font-size:clamp(46px,7.4vw,130px)}
+.zitat{font-size:clamp(22px,2.2vw,38px);font-weight:700;line-height:1.2;border-left:6px solid var(--o);padding-left:clamp(16px,2vw,30px)}
+.zitat cite{display:block;font-style:normal;font-size:14px;font-weight:600;margin-top:14px;opacity:.7}
+.ziele{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:40px}
+.ziele div{background:var(--p);color:var(--c);border-radius:22px;padding:22px}
+.ziele div:nth-child(2){background:var(--o)}.ziele div:nth-child(3){background:var(--b)}
+.ziele b{font-family:var(--d);font-stretch:115%;font-size:clamp(24px,2.2vw,36px);text-transform:uppercase;display:block;line-height:.95;margin-bottom:8px}
+@media (max-width:900px){.brief-grid,.ziele{grid-template-columns:1fr}}
+
+/* Research */
+.research{background:var(--pt)}
+.research h2{font-size:clamp(52px,9vw,170px);margin:14px 0 30px}
+.fakten{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:2px;margin-top:50px;background:rgba(252,250,247,.15);border-radius:26px;overflow:hidden}
+.fakt{background:var(--pt);padding:clamp(22px,2.6vw,40px);display:flex;flex-direction:column;gap:12px;min-height:250px}
+.fakt b{white-space:nowrap;font-family:var(--d);font-weight:900;font-stretch:112%;font-size:clamp(38px,3.6vw,64px);line-height:.9;color:var(--o);letter-spacing:-.03em}
+.fakt:nth-child(3n+2) b{color:var(--b)}.fakt:nth-child(3n) b{color:var(--g)}
+.fakt p{font-size:16px}.fakt a{font-size:12px;opacity:.6;margin-top:auto;word-break:break-word}
+.insight{margin-top:clamp(60px,8vw,120px);display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,80px);align-items:center}
+.insight h3{font-size:clamp(40px,6vw,104px)}
+.insight .bild{border-radius:28px;overflow:hidden;aspect-ratio:4/3}
+.insight .bild img{width:100%;height:100%;object-fit:cover}
+@media (max-width:900px){.insight{grid-template-columns:1fr}}
+
+/* Idee */
+.idee{background:var(--o);text-align:center;padding-top:clamp(100px,14vw,220px);padding-bottom:clamp(100px,14vw,220px)}
+.idee h2{font-size:clamp(60px,13vw,250px)}
+.idee .lead{margin:34px auto 0;font-weight:600}
+.saeulen{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:clamp(50px,7vw,100px);text-align:left}
+.saeule{background:var(--p);border-radius:26px;padding:clamp(22px,2.4vw,36px);min-height:260px;display:flex;flex-direction:column;gap:12px}
+.saeule:nth-child(2){background:var(--c);color:var(--p)}.saeule:nth-child(3){background:var(--b)}
+.saeule b{font-family:var(--d);font-weight:900;font-stretch:118%;font-size:clamp(34px,3.6vw,64px);text-transform:uppercase;line-height:.88}
+@media (max-width:900px){.saeulen{grid-template-columns:1fr}}
+.endline{margin-top:clamp(60px,8vw,110px);display:inline-flex;align-items:center;gap:18px;background:var(--p);border-radius:99px;padding:14px 28px 14px 14px}
+.endline img{width:120px}
+.endline span{font-family:var(--d);font-weight:900;font-stretch:115%;font-size:clamp(20px,2.2vw,36px);text-transform:uppercase}
+
+/* Angles */
+.angles{background:var(--p);padding-left:0;padding-right:0}
+.angles-kopf{padding:0 var(--rand)}
+.angles-kopf h2{font-size:clamp(52px,9vw,170px);margin-top:14px}
+.angle{display:grid;grid-template-columns:1.05fr 1fr;min-height:100svh;margin-top:clamp(60px,8vw,120px)}
+.angle:nth-child(even) .angle-bild{order:2}
+.angle-bild{position:relative;overflow:hidden;min-height:60vh}
+.angle-bild>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.angle.an .angle-bild>img{transform:scale(1)}
+.angle-bild .ueber{position:absolute;left:clamp(16px,3vw,44px);right:clamp(16px,3vw,44px);bottom:clamp(16px,3vw,44px);font-size:clamp(40px,6vw,110px);text-shadow:0 6px 30px rgba(0,0,0,.4)}
+.angle-text{padding:clamp(40px,6vw,100px) var(--rand);display:flex;flex-direction:column;gap:22px;justify-content:center}
+.angle-text .nr{font-family:var(--d);font-weight:900;font-size:clamp(70px,9vw,160px);line-height:.8;opacity:.18}
+.angle-text h3{font-size:clamp(44px,5.6vw,104px)}
+.angle-text ul{list-style:none;display:grid;gap:10px}
+.angle-text li{padding:13px 0;border-top:1px solid rgba(252,250,247,.22);display:grid;grid-template-columns:130px 1fr;gap:16px;font-size:16px}
+.angle-text li span{opacity:.6;font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;padding-top:3px}
+.a1{background:var(--pt)}.a2{background:var(--o)}.a3{background:var(--b)}.a4{background:var(--c);color:var(--p)}.a5{background:var(--n)}
+.a4 li{border-color:rgba(79,4,35,.2)}
+.hooks{display:flex;flex-wrap:wrap;gap:8px}
+.hooks em{font-style:normal;background:rgba(252,250,247,.14);border-radius:99px;padding:8px 14px;font-size:15px;font-weight:600}
+.a4 .hooks em{background:rgba(79,4,35,.08)}
+@media (max-width:900px){.angle{grid-template-columns:1fr}.angle:nth-child(even) .angle-bild{order:0}.angle-text li{grid-template-columns:1fr;gap:4px}}
+
+/* Preis Rechner */
+.preis{background:var(--c);color:var(--p)}
+.preis h2{font-size:clamp(52px,9.4vw,180px)}
+.rechner{margin-top:clamp(40px,6vw,80px);display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(24px,4vw,60px);background:var(--p);color:var(--c);border-radius:32px;padding:clamp(22px,3.6vw,56px)}
+.rechner-wert{font-family:var(--d);font-weight:900;font-stretch:118%;font-size:clamp(80px,11vw,200px);line-height:.85;color:var(--o);font-variant-numeric:tabular-nums;margin:10px 0 18px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:transparent;cursor:pointer;--w:0%}
+input[type=range]::-webkit-slider-runnable-track{height:12px;border-radius:99px;background:linear-gradient(90deg,var(--o) var(--w),rgba(252,250,247,.2) var(--w))}
+input[type=range]::-moz-range-track{height:12px;border-radius:99px;background:rgba(252,250,247,.2)}
+input[type=range]::-moz-range-progress{height:12px;border-radius:99px;background:var(--o)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:36px;height:36px;border-radius:50%;background:var(--g);margin-top:-12px;border:4px solid var(--p)}
+input[type=range]::-moz-range-thumb{width:30px;height:30px;border-radius:50%;background:var(--g);border:4px solid var(--p)}
+.gerichte{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px;align-content:start}
+.gericht{background:rgba(252,250,247,.08);border-radius:18px;padding:16px;transition:opacity .3s,transform .3s}
+.gericht.aus{opacity:.22;transform:scale(.97)}
+.gericht b{display:block;font-family:var(--d);font-weight:800;font-stretch:110%;text-transform:uppercase;font-size:20px;line-height:1}
+.gericht span{font-size:13px;opacity:.75}
+.gericht i{font-style:normal;float:right;font-weight:700;color:var(--g)}
+@media (max-width:900px){.rechner{grid-template-columns:1fr}}
+
+/* OOH */
+.ooh{background:var(--n)}
+.ooh h2{font-size:clamp(52px,9vw,170px);margin:14px 0 20px}
+.wand{margin-top:clamp(40px,6vw,80px);background:#8a8378 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .28 0 0 0 0 .25 0 0 0 .35 0'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)'/%3E%3C/svg%3E");border-radius:22px;padding:clamp(14px,2vw,30px);display:flex;gap:clamp(6px,.8vw,12px);overflow-x:auto;scroll-snap-type:x mandatory}
+.plakat{container-type:inline-size;flex:0 0 clamp(230px,24vw,380px);aspect-ratio:420/594;border-radius:3px;position:relative;overflow:hidden;scroll-snap-align:start;box-shadow:0 18px 30px rgba(0,0,0,.35);display:flex;flex-direction:column;padding:clamp(14px,1.7vw,26px);transform:rotate(var(--r,0deg))}
+.plakat .zeile{font-family:var(--d);font-weight:900;font-stretch:120%;text-transform:uppercase;line-height:.84;letter-spacing:-.03em;position:relative;z-index:2}
+.plakat img.f{position:relative;z-index:1;flex:1 1 0;min-height:0;left:auto!important;bottom:auto!important;top:auto;width:150%!important;max-width:none;height:auto;margin:1% -25% -9%;object-fit:contain;object-position:50% 60%;filter:drop-shadow(0 3cqi 4cqi rgba(0,0,0,.35))}
+.plakat .fuss{margin-top:0!important}
+.plakat .ps{top:auto!important;bottom:24%}
+.plakat .fuss{margin-top:auto;position:relative;z-index:2;display:flex;justify-content:space-between;align-items:flex-end;gap:8px}
+.plakat .fuss img{width:42%}
+.plakat .fuss small{font-size:4.4cqi;font-weight:700;text-align:right;line-height:1.2;text-transform:uppercase}
+.plakat .ps{position:absolute;z-index:3;right:6%;width:30%;aspect-ratio:1;border-radius:50%;background:var(--g);color:var(--p);display:grid;place-items:center;text-align:center;transform:rotate(-12deg);font-family:var(--d);font-weight:900;font-stretch:110%;line-height:.9}
+.plakat .ps span{font-size:3.6cqi;display:block;font-family:var(--t);font-weight:700}
+.plakat .ps b{font-size:8cqi}
+.pa{background:var(--p)}.po{background:var(--o)}
+
+/* Sorry Serie ganz oben */
+.serie{background:var(--n);padding:clamp(100px,9vw,140px) var(--rand) clamp(40px,5vw,80px)}
+.serie h2{font-size:clamp(44px,7vw,130px);margin:12px 0 clamp(24px,3vw,44px)}
+.serie-reihe{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.6vw,26px)}
+.serie-reihe .plakat{flex:none;width:100%}
+.serie-text{margin-top:clamp(20px,2.4vw,36px);max-width:46em;font-size:clamp(16px,1.2vw,20px);line-height:1.5;opacity:.85}
+.serie-text a{color:var(--o);font-weight:700;white-space:nowrap}
+@media (max-width:900px){.serie-reihe{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.pl{min-width:0}
+.dl{display:flex;align-items:center;justify-content:center;min-height:48px;margin-top:14px;padding:8px 14px;border-radius:999px;background:var(--o);color:#fff;font-weight:800;font-size:clamp(14px,1vw,17px);text-align:center;text-decoration:none;transition:background .2s,color .2s}
+.dl:hover,.dl:focus-visible{background:var(--c);color:var(--p)}
+.dl.gross{display:inline-flex;margin:0 0 clamp(20px,2.4vw,36px);padding:12px 26px}
+.vk{margin:0 0 18px}.vk h3{font-size:clamp(28px,2.8vw,48px);margin:0 0 6px}.vk p{opacity:.85;font-size:clamp(16px,1.2vw,20px)}
+#version-b{scroll-margin-top:100px;margin-top:clamp(60px,7vw,120px)}
+@media (min-width:901px){.serie-reihe.fuenf{grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(10px,1.2vw,20px)}}
+
+/* Kollektions Plakat */
+.koll-block{display:grid;grid-template-columns:1fr minmax(0,460px);gap:clamp(24px,4vw,70px);align-items:center;margin-top:clamp(40px,5vw,80px)}
+.koll-text h3{font-size:clamp(40px,5.4vw,96px);margin:12px 0 20px}
+.koll-text p{font-size:clamp(16px,1.2vw,20px);line-height:1.5;opacity:.85;max-width:30em}
+.koll-block .plakat{flex:none;width:100%}
+.plakat.koll .logo{width:36cqi;margin:7cqi auto 5cqi}
+.plakat.koll .k-raster{flex:1 1 0;min-height:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:3cqi 4cqi;margin:4cqi 6cqi 3cqi}
+.plakat.koll .k-zelle{display:grid;grid-template-rows:auto minmax(0,1fr) auto;justify-items:center;text-align:center;min-height:0}
+.plakat.koll .k-alt{position:relative;font-family:var(--d);font-weight:900;font-stretch:118%;text-transform:uppercase;font-size:5.4cqi;line-height:1;color:var(--c);opacity:.9;padding:0 1cqi}
+.plakat.koll .k-alt::after{content:"";position:absolute;left:-4%;right:-4%;top:46%;height:1.3cqi;background:var(--o);transform:rotate(-7deg);border-radius:1cqi}
+.plakat.koll .k-zelle img{width:100%;height:100%;object-fit:contain;min-height:0;filter:drop-shadow(0 2cqi 2.5cqi rgba(0,0,0,.4))}
+.plakat.koll .k-neu{font-size:3.3cqi;font-weight:700;color:var(--c);line-height:1.15;margin-top:1cqi}
+.plakat.koll .k-neu b{color:var(--b);font-weight:800;display:block;white-space:nowrap}
+.plakat.neu.koll .ps{top:3cqi!important;right:2.5cqi;width:22cqi;transform:rotate(-12deg)}
+.plakat.neu.koll .ps span{font-size:2.8cqi;margin-bottom:.4cqi}.plakat.neu.koll .ps b{font-size:2.8cqi}
+@media (max-width:900px){.koll-block{grid-template-columns:1fr}.koll-block .plakat{max-width:460px;margin:0 auto}}
+
+/* Variante 2: Food in Szene */
+.variante{margin-top:clamp(60px,7vw,120px);margin-bottom:clamp(24px,3vw,44px);max-width:52em}
+.variante h3{font-size:clamp(40px,5.4vw,96px);margin:12px 0 18px}
+.variante p{font-size:clamp(16px,1.2vw,20px);line-height:1.5;opacity:.85}
+.plakat.neu.v2 .prod{margin:0 3cqi 2cqi}
+.plakat.neu.v2 img.f{object-position:50% 100%}
+.plakat.neu.v2 .ps{top:1%!important;bottom:auto!important;right:0;transform:rotate(-10deg)}
+.plakat.neu.koll.v2 .ps{top:3cqi!important;right:2.5cqi}
+
+/* Variante 3: Der Trennungsbrief */
+.plakat.neu.v3 .logo{width:34cqi;margin:6cqi auto 4cqi}
+.plakat.neu.v3 .brief{position:relative;z-index:3;flex:none;margin:4cqi 9cqi 0 7cqi;background:var(--c);color:var(--p);padding:3.4cqi 4cqi 3cqi;transform:rotate(-2.5deg);box-shadow:0 2cqi 4cqi rgba(0,0,0,.3);display:flex;flex-direction:column;gap:.8cqi;font-size:3.5cqi;line-height:1.25}
+.plakat.neu.v3.pw .brief{background:#fff;border:.5cqi solid var(--p)}
+.plakat.neu.v3 .brief b{font-family:var(--d);font-weight:900;font-stretch:115%;text-transform:uppercase;font-size:4.2cqi;line-height:1}
+.plakat.neu.v3 .brief i{font-style:normal;font-weight:800;color:var(--o);align-self:flex-end;font-size:3.6cqi}
+.plakat.neu.v3 .brief .kreuz{position:absolute;right:-2.4cqi;top:-2.6cqi;width:7cqi;height:8cqi;display:grid;place-items:center;background:var(--o);color:var(--c);font-weight:900;font-size:4.6cqi;transform:rotate(8deg)}
+.plakat.neu.v3 .prod{margin:-2cqi 2cqi 1.5cqi}
+.plakat.neu.v3 img.f{object-position:50% 100%}
+.plakat.neu.v3 .ps{top:auto!important;bottom:30%!important;right:auto;left:1cqi;width:27cqi;transform:rotate(-10deg)}
+.plakat.neu.v3 .unter em{font-style:normal;color:var(--b);display:block;font-family:var(--d);font-weight:900;font-stretch:115%;font-size:5.2cqi;line-height:1;margin-bottom:.8cqi}
+.plakat.neu.v3.po .unter em{color:var(--c)}
+.plakat.neu.koll.v3 .ps{top:1.5cqi!important;bottom:auto!important;right:3cqi;left:auto;width:20cqi;transform:rotate(-12deg)}
+.plakat.neu.koll.v3 .logo{margin:7cqi auto 6cqi}
+.plakat.koll.v3 .k-alt{font-size:4.3cqi}
+.plakat.koll.v3 .k-frage{flex:none;text-align:center;font-weight:800;font-size:4cqi;color:var(--c);margin:3cqi 0 0;text-transform:uppercase;letter-spacing:.04em}
+.plakat.koll.v3 .k-raster{margin-top:2cqi}
+.plakat.koll.v3 .k-alt{display:inline-flex;align-items:center;gap:1.4cqi}
+.plakat.koll.v3 .k-alt::after{left:22%}
+.plakat.koll.v3 .k-alt .box{font-style:normal;width:5cqi;height:5cqi;display:grid;place-items:center;border:.5cqi solid var(--c);color:var(--o);font-size:3.6cqi;line-height:1;flex:none}
+/* Sorry Serie nach Mmaah CI (08.12.2026): Logo oben mittig, Headline Blocksatz, Produkt ganz und groß */
+.plakat.neu{padding:0;align-items:stretch;transform:none}
+.plakat.neu.pw{background:#fff;color:var(--p)}
+.plakat.neu .logo{width:44cqi;margin:8cqi auto 6cqi;display:block;flex:none}
+.plakat.neu .zeile{letter-spacing:-.02em;margin:0 7cqi}
+.plakat.neu .c-o{color:var(--o)}.plakat.neu .c-w{color:var(--c)}.plakat.neu .c-p{color:var(--p)}.plakat.neu .c-b{color:var(--b)}
+.plakat.neu .prod{position:relative;flex:1 1 0;min-height:0;display:flex;align-items:center;justify-content:center;margin:2cqi 3cqi 3cqi}
+.plakat.neu img.f{flex:none;width:100%!important;height:100%;max-height:100%;margin:0;object-fit:contain;object-position:50% 62%}
+.plakat.neu .ps{top:-3%!important;bottom:auto!important;right:2cqi;width:33cqi;border-radius:0;background:url("../img/welle.svg") center/contain no-repeat}
+.plakat.neu .ps>div{max-width:62%}
+.plakat.neu .ps span{font-size:3.2cqi;line-height:1.05;margin-bottom:.6cqi}
+.plakat.neu .ps b{font-size:5.7cqi;white-space:nowrap;display:block}
+.plakat.neu .unter{flex:none;text-align:center;font-weight:800;font-size:4.3cqi;letter-spacing:.02em;text-transform:uppercase;line-height:1.2;margin:0 7cqi 6cqi}
+.plakat.neu.pa .unter{color:var(--c)}.plakat.neu.po .unter{color:var(--p)}.plakat.neu.pw .unter{color:var(--p)}.pb{background:var(--b)}.pc{background:var(--c);color:var(--p)}.pg{background:var(--g);color:var(--p)}
+/* Variante 1 Feinschliff 08.12.2026: Welle kleiner, Name groesser als Preis, Essen groesser */
+.plakat.neu:not(.v2):not(.v3):not(.koll) .logo{width:38cqi;margin:5cqi auto 3cqi}
+.plakat.neu:not(.v2):not(.v3):not(.koll) .prod{margin:0;overflow:visible}
+.plakat.neu:not(.v2):not(.v3):not(.koll) img.f{width:100%!important;height:100%;max-height:100%}
+.plakat.neu:not(.v2):not(.v3):not(.koll) .ps{width:21cqi;top:1.5cqi!important;right:1.5cqi;z-index:4}
+.plakat.neu:not(.v2):not(.v3):not(.koll) .ps>div{max-width:84%}
+.plakat.neu:not(.v2):not(.v3):not(.koll) .ps span{font-size:3cqi;hyphens:none;font-weight:900;line-height:.98;margin-bottom:.5cqi}
+.plakat.neu:not(.v2):not(.v3):not(.koll) .ps b{font-size:2.4cqi;font-weight:800}
+.plakat.neu:not(.v2):not(.v3):not(.koll) .unter{margin-bottom:4.5cqi}
+.plakat.neu:not(.v2):not(.v3):not(.koll) img.f[src*="p_bites"]{transform:scale(1.18);transform-origin:50% 55%}
+
+.stadt{margin-top:clamp(40px,6vw,80px);display:grid;grid-template-columns:1fr;gap:14px}
+.cl{position:relative;border-radius:26px;overflow:hidden;min-height:520px}
+.cl>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.55) saturate(1.1)}
+.cl .box{position:absolute;left:50%;top:50%;transform:translate(-50%,-46%);width:min(40%,280px);aspect-ratio:118/175;background:#111;border-radius:6px;padding:4%;box-shadow:0 0 0 6px #2a2a2a,0 0 80px rgba(255,64,5,.55)}
+.cl .box .plakat{width:100%;height:100%;flex:none;box-shadow:none;padding:12px}
+.cl figcaption{position:absolute;left:20px;bottom:18px;right:20px;font-size:13px;opacity:.85}
+.gf{position:relative;border-radius:26px;overflow:hidden;background:var(--o);padding:clamp(20px,2.4vw,34px);display:flex;flex-direction:column;justify-content:space-between;min-height:520px}
+.gf .zeile{font-size:clamp(36px,3.8vw,70px);position:relative;z-index:2}.gf .mono{position:relative;z-index:2}
+.gf img{position:absolute;right:-16%;bottom:-12%;width:104%;z-index:1}
+@media (max-width:900px){.stadt{grid-template-columns:1fr}}
+
+/* Social */
+.social{background:var(--b)}
+.social h2{font-size:clamp(52px,9vw,170px);margin:14px 0 20px}
+.phones{margin-top:clamp(40px,6vw,80px);display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:clamp(14px,2vw,26px)}
+.phone{background:var(--n);border-radius:38px;padding:10px;box-shadow:0 30px 60px rgba(27,1,12,.35)}
+.screen{position:relative;aspect-ratio:9/16;border-radius:30px;overflow:hidden;background:var(--p)}
+.screen>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.screen .ol{position:absolute;inset:0;background:linear-gradient(180deg,rgba(27,1,12,.55),transparent 35%,transparent 55%,rgba(27,1,12,.85))}
+.screen .hook{position:absolute;top:9%;left:7%;right:7%;font-family:var(--d);font-weight:900;font-stretch:112%;text-transform:uppercase;font-size:clamp(22px,2vw,30px);line-height:.95}
+.screen .hook mark{background:var(--o);color:var(--c);padding:0 .12em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.screen .ui{position:absolute;right:5%;bottom:20%;display:grid;gap:14px;justify-items:center;font-size:11px;font-weight:700}
+.screen .ui i{width:34px;height:34px;border-radius:50%;background:rgba(252,250,247,.25);display:block}
+.screen .cap{position:absolute;left:6%;right:22%;bottom:6%;font-size:13px;line-height:1.35}
+.screen .cap b{display:block;margin-bottom:4px}
+.phone-text{padding:18px 12px 10px;color:var(--c)}
+.phone-text h4{font-family:var(--d);font-stretch:115%;font-size:24px;text-transform:uppercase;line-height:1}
+.phone-text p{font-size:14px;opacity:.85;margin-top:8px}
+.phone-text ol{font-size:13px;margin:10px 0 0 18px;opacity:.85;display:grid;gap:3px}
+.dreh{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:12%}
+.dreh .d{font-size:clamp(34px,3.4vw,52px)}
+
+/* Rollout */
+.rollout{background:var(--c);color:var(--p)}
+.rollout h2{font-size:clamp(52px,9vw,170px);margin:14px 0 20px}
+.phasen{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:clamp(40px,6vw,80px)}
+.phase{border-radius:26px;padding:clamp(22px,2.6vw,40px);background:var(--neb);display:flex;flex-direction:column;gap:12px}
+.phase:nth-child(2){background:var(--p);color:var(--c)}.phase:nth-child(3){background:var(--o);color:var(--c)}
+.phase b{font-family:var(--d);font-weight:900;font-stretch:118%;font-size:clamp(34px,3.4vw,58px);text-transform:uppercase;line-height:.9}
+.phase ul{margin-left:18px;display:grid;gap:6px;font-size:15px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:2px;margin-top:14px;border-radius:26px;overflow:hidden;background:rgba(79,4,35,.15)}
+.kpis div{background:var(--c);padding:22px}
+.kpis b{font-family:var(--d);font-weight:900;font-stretch:115%;font-size:clamp(28px,2.6vw,44px);color:var(--o);display:block;line-height:1}
+.kpis span{font-size:14px}
+@media (max-width:900px){.phasen{grid-template-columns:1fr}}
+
+/* Check */
+.check{background:var(--pt)}
+.check h2{font-size:clamp(46px,7vw,130px);margin:14px 0 30px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:14px 12px;border-top:1px solid rgba(252,250,247,.18);vertical-align:top}
+th{font-size:12px;letter-spacing:.12em;text-transform:uppercase;opacity:.6}
+.amp{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:8px;vertical-align:-1px}
+.gr{background:#3ad07a}.ge{background:var(--g)}.ro{background:var(--o)}
+.tab-wrap{overflow-x:auto}
+
+/* Shots */
+.shots{background:var(--p)}
+.shots h2{font-size:clamp(46px,7vw,130px);margin:14px 0 20px}
+.shotgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px;margin-top:40px}
+.shot{border:1px dashed rgba(252,250,247,.35);border-radius:22px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.shot b{font-family:var(--d);font-stretch:115%;font-size:24px;text-transform:uppercase;line-height:1}
+.shot code{font-family:ui-monospace,Menlo,monospace;font-size:12.5px;line-height:1.5;background:rgba(0,0,0,.25);border-radius:12px;padding:12px;white-space:pre-wrap;display:block}
+.shot button{align-self:flex-start;background:var(--o);color:var(--c);border:0;border-radius:99px;padding:9px 16px;font-weight:700;font-size:13px;cursor:pointer}
+
+/* Ende */
+.ende{background:var(--o);min-height:90svh;display:flex;flex-direction:column;justify-content:center}
+.ende h2{font-size:clamp(64px,14vw,270px)}
+.ende .kr{font-size:clamp(90px,16vw,300px);line-height:.9;color:var(--p)}
+.ende ol{margin:40px 0 0 22px;display:grid;gap:10px;font-size:clamp(17px,1.4vw,22px);font-weight:600;max-width:46em}
+footer{background:var(--n);padding:30px var(--rand);font-size:13px;opacity:.85;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<div class="fort" id="fort"></div>
+<nav class="nav">
+  <div class="links"><a href="../" aria-label="Zur Übersicht"><img src="../img/logo.svg" alt="Mmaah!"></a><a class="zurueck" href="../">Alle Versionen</a><a class="zurueck" href="../v2/">Version 2.0</a><a class="zurueck" href="../v3/">Version 3.0</a></div>
+  <div class="menu">
+    <a href="#brief">Auftrag</a><a href="#research">Research</a><a href="#idee">Idee</a><a href="#angles">Angles</a><a href="#preis">Preis</a><a href="#ooh">OOH</a><a href="#social">Social</a><a href="#rollout">Rollout</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="serie" id="serie">
+  <span class="mono" style="color:var(--o)">Neu · Die Sorry Serie</span>
+  <h2 class="d">Sorry, <span class="o">Fast Food.</span></h2>
+  <div class="vk"><h3 class="d">Version <span class="o">A</span></h3><p>Überall derselbe Zeilenabstand.</p></div>
+  <a class="dl gross" href="../download/Mmaah_Sorry_Plakate_A1.zip" download>Version A herunterladen, DIN A1 (ZIP)</a>
+  <div class="serie-reihe">
+      <div class="pl"><div class="plakat neu pa"><img class="logo" src="../img/logo_ksf.svg" alt="Mmaah! Korean Street Food"><div class="zeile"><span class="c-o">Sorry,</span><br><span class="c-w">Currywurst.</span></div><div class="prod"><img class="f" src="../img/p_bites.webp" alt="Boneless Bites mit Sauce"><div class="ps"><div><span>Korean Fried Chicken</span><b>6,90 €</b></div></div></div><p class="unter">Probier Mmaah was Neues!</p></div><a class="dl" href="../download/Mmaah_Sorry_Currywurst_A1.pdf" download>Download DIN A1</a></div>
+      <div class="pl"><div class="plakat neu po"><img class="logo" src="../img/logo_ksf_weiss.svg" alt="Mmaah! Korean Street Food"><div class="zeile"><span class="c-w">Sorry,</span><br><span class="c-p">Döner.</span></div><div class="prod"><img class="f" src="../img/p_bbqmix.webp" alt="BBQ Mix mit Rind, Hähnchen und Salat"><div class="ps"><div><span>BBQ Mix</span><b>10,90 €</b></div></div></div><p class="unter">Probier Mmaah was Neues!</p></div><a class="dl" href="../download/Mmaah_Sorry_Doener_A1.pdf" download>Download DIN A1</a></div>
+      <div class="pl"><div class="plakat neu pw"><img class="logo" src="../img/logo_ksf.svg" alt="Mmaah! Korean Street Food"><div class="zeile"><span class="c-o">Sorry,</span><br><span class="c-p">Pizza.</span></div><div class="prod"><img class="f" src="../img/p_kcheese.webp" alt="K-Cheese Fries mit Käsesauce"><div class="ps"><div><span>K‑Cheese Fries</span><b>3,90 €</b></div></div></div><p class="unter">Probier Mmaah was Neues!</p></div><a class="dl" href="../download/Mmaah_Sorry_Pizza_A1.pdf" download>Download DIN A1</a></div>
+      <div class="pl"><div class="plakat neu pa"><img class="logo" src="../img/logo_ksf.svg" alt="Mmaah! Korean Street Food"><div class="zeile"><span class="c-w">Sorry,</span><br><span class="c-b">Burger.</span></div><div class="prod"><img class="f" src="../img/p_bulgogi.webp" alt="Bul Gogi mit Rind, Reis und Salat"><div class="ps"><div><span>Bul Gogi</span><b>10,50 €</b></div></div></div><p class="unter">Probier Mmaah was Neues!</p></div><a class="dl" href="../download/Mmaah_Sorry_Burger_A1.pdf" download>Download DIN A1</a></div>
+  </div>
+  <div class="koll-block">
+    <div class="koll-text"><span class="mono" style="color:var(--o)">Die komplette Kollektion</span><h3 class="d">Alle vier.<br><span class="o">Ein Plakat.</span></h3><p>Der Abschluss der Serie: vier Klassiker bekommen auf einmal ihre Absage, jeder mit seinem Mmaah Ersatz direkt darunter. Funktioniert als Finale an der Wand nach den Einzelmotiven, als Story Slide und als Aufsteller im Store.</p></div>
+    <div class="pl"><div class="plakat neu koll pa"><img class="logo" src="../img/logo_ksf.svg" alt="Mmaah! Korean Street Food"><div class="zeile"><span class="c-o">Sorry,</span><br><span class="c-w">an alle.</span></div><div class="k-raster"><div class="k-zelle"><span class="k-alt">Currywurst</span><img src="../img/p_bites.webp" alt="Boneless Bites"><span class="k-neu"><b>Boneless Bites</b> 6,90 €</span></div><div class="k-zelle"><span class="k-alt">Döner</span><img src="../img/p_bbqmix.webp" alt="BBQ Mix"><span class="k-neu"><b>BBQ Mix</b> 10,90 €</span></div><div class="k-zelle"><span class="k-alt">Pizza</span><img src="../img/p_kcheese.webp" alt="K-Cheese Fries"><span class="k-neu"><b>K-Cheese Fries</b> 3,90 €</span></div><div class="k-zelle"><span class="k-alt">Burger</span><img src="../img/p_bulgogi.webp" alt="Bul Gogi"><span class="k-neu"><b>Bul Gogi</b> 10,50 €</span></div></div><div class="ps"><div><span>4× neu</span><b>ab 3,90 €</b></div></div><p class="unter">Probier Mmaah was Neues!</p></div><a class="dl" href="../download/Mmaah_Sorry_An_alle_A1.pdf" download>Download DIN A1</a></div>
+  </div>
+  <div class="vk" id="version-b"><h3 class="d">Version <span class="o">B</span></h3><p>Engerer Zeilenabstand, je Plakat eigens gesetzt.</p></div>
+  <a class="dl gross" href="../download/Mmaah_Sorry_Plakate_A1_VersionB.zip" download>Version B herunterladen, DIN A1 (ZIP)</a>
+  <div class="serie-reihe fuenf">
+      <div class="pl"><div data-pid="b01" data-gap=".052" class="plakat neu pa"><img class="logo" src="../img/logo_ksf.svg" alt="Mmaah! Korean Street Food"><div class="zeile"><span class="c-o">Sorry,</span><br><span class="c-w">Currywurst.</span></div><div class="prod"><img class="f" src="../img/p_bites.webp" alt="Boneless Bites mit Sauce"><div class="ps"><div><span>Korean Fried Chicken</span><b>6,90 €</b></div></div></div><p class="unter">Probier Mmaah was Neues!</p></div><a class="dl" href="../download/Mmaah_Sorry_Currywurst_A1_VersionB.pdf" download>Download DIN A1</a></div>
+      <div class="pl"><div data-pid="b02" data-gap=".053" class="plakat neu po"><img class="logo" src="../img/logo_ksf_weiss.svg" alt="Mmaah! Korean Street Food"><div class="zeile"><span class="c-w">Sorry,</span><br><span class="c-p">Döner.</span></div><div class="prod"><img class="f" src="../img/p_bbqmix.webp" alt="BBQ Mix mit Rind, Hähnchen und Salat"><div class="ps"><div><span>BBQ Mix</span><b>10,90 €</b></div></div></div><p class="unter">Probier Mmaah was Neues!</p></div><a class="dl" href="../download/Mmaah_Sorry_Doener_A1_VersionB.pdf" download>Download DIN A1</a></div>
+      <div class="pl"><div data-pid="b03" data-gap=".037" class="plakat neu pw"><img class="logo" src="../img/logo_ksf.svg" alt="Mmaah! Korean Street Food"><div class="zeile"><span class="c-o">Sorry,</span><br><span class="c-p">Pizza.</span></div><div class="prod"><img class="f" src="../img/p_kcheese.webp" alt="K-Cheese Fries mit Käsesauce"><div class="ps"><div><span>K‑Cheese Fries</span><b>3,90 €</b></div></div></div><p class="unter">Probier Mmaah was Neues!</p></div><a class="dl" href="../download/Mmaah_Sorry_Pizza_A1_VersionB.pdf" download>Download DIN A1</a></div>
+      <div class="pl"><div data-pid="b04" data-gap=".037" class="plakat neu pa"><img class="logo" src="../img/logo_ksf.svg" alt="Mmaah! Korean Street Food"><div class="zeile"><span class="c-w">Sorry,</span><br><span class="c-b">Burger.</span></div><div class="prod"><img class="f" src="../img/p_bulgogi.webp" alt="Bul Gogi mit Rind, Reis und Salat"><div class="ps"><div><span>Bul Gogi</span><b>10,50 €</b></div></div></div><p class="unter">Probier Mmaah was Neues!</p></div><a class="dl" href="../download/Mmaah_Sorry_Burger_A1_VersionB.pdf" download>Download DIN A1</a></div>
+      <div class="pl"><div data-pid="b05" data-gap=".052" class="plakat neu koll pa"><img class="logo" src="../img/logo_ksf.svg" alt="Mmaah! Korean Street Food"><div class="zeile"><span class="c-o">Sorry,</span><br><span class="c-w">an alle.</span></div><div class="k-raster"><div class="k-zelle"><span class="k-alt">Currywurst</span><img src="../img/p_bites.webp" alt="Boneless Bites"><span class="k-neu"><b>Boneless Bites</b> 6,90 €</span></div><div class="k-zelle"><span class="k-alt">Döner</span><img src="../img/p_bbqmix.webp" alt="BBQ Mix"><span class="k-neu"><b>BBQ Mix</b> 10,90 €</span></div><div class="k-zelle"><span class="k-alt">Pizza</span><img src="../img/p_kcheese.webp" alt="K-Cheese Fries"><span class="k-neu"><b>K-Cheese Fries</b> 3,90 €</span></div><div class="k-zelle"><span class="k-alt">Burger</span><img src="../img/p_bulgogi.webp" alt="Bul Gogi"><span class="k-neu"><b>Bul Gogi</b> 10,50 €</span></div></div><div class="ps"><div><span>4× neu</span><b>ab 3,90 €</b></div></div><p class="unter">Probier Mmaah was Neues!</p></div><a class="dl" href="../download/Mmaah_Sorry_An_alle_A1_VersionB.pdf" download>Download DIN A1</a></div>
+  </div>
+  <div class="variante">
+    <span class="mono" style="color:var(--o)">Variante 2 · Food in Szene</span>
+    <h3 class="d">Heiß. Saftig. <span class="o">Jetzt.</span></h3>
+    <p>Dieselben vier Motive, das Essen aus neuen Perspektiven: Glasur tropft, Käse zieht Fäden, Sauce läuft, Dampf steigt. Produkte unverändert von der Karte, Bilder mit Higgsfield aus den echten Produktfotos erzeugt (KI Visual, kennzeichnen).</p>
+  </div>
+  <div class="serie-reihe">
+      <div class="plakat neu v2 pa"><img class="logo" src="../img/logo_ksf.svg" alt="Mmaah! Korean Street Food"><div class="zeile"><span class="c-o">Sorry,</span><br><span class="c-w">Currywurst.</span></div><div class="prod"><img class="f" src="../img/v2_bites.webp" alt="Boneless Bites mit Sauce"><div class="ps"><div><span>Korean Fried Chicken</span><b>6,90 €</b></div></div></div><p class="unter">Heute leider Bock auf was Neues.</p></div>
+      <div class="plakat neu v2 po"><img class="logo" src="../img/logo_ksf_weiss.svg" alt="Mmaah! Korean Street Food"><div class="zeile"><span class="c-w">Sorry,</span><br><span class="c-p">Döner.</span></div><div class="prod"><img class="f" src="../img/v2_bbqmix.webp" alt="BBQ Mix mit Rind, Hähnchen und Salat"><div class="ps"><div><span>BBQ Mix</span><b>10,90 €</b></div></div></div><p class="unter">Probier Mmaah was Neues!</p></div>
+      <div class="plakat neu v2 pw"><img class="logo" src="../img/logo_ksf.svg" alt="Mmaah! Korean Street Food"><div class="zeile"><span class="c-o">Sorry,</span><br><span class="c-p">Pizza.</span></div><div class="prod"><img class="f" src="../img/v2_kcheese.webp" alt="K-Cheese Fries mit Käsesauce"><div class="ps"><div><span>K‑Cheese Fries</span><b>3,90 €</b></div></div></div><p class="unter">Heute leider Bock auf was Neues.</p></div>
+      <div class="plakat neu v2 pa"><img class="logo" src="../img/logo_ksf.svg" alt="Mmaah! Korean Street Food"><div class="zeile"><span class="c-w">Sorry,</span><br><span class="c-b">Burger.</span></div><div class="prod"><img class="f" src="../img/v2_plantbased.webp" alt="Plantbased BBQ mit Reis und Salat"><div class="ps"><div><span>Plantbased BBQ</span><b>8,50 €</b></div></div></div><p class="unter">Probier Mmaah was Neues!</p></div>
+  </div>
+  <div class="koll-block">
+    <div class="koll-text"><span class="mono" style="color:var(--o)">Variante 2 · Kollektion</span><h3 class="d">Alle vier.<br><span class="o">Mit Dampf.</span></h3><p>Das Kollektions Plakat mit den neuen Food Bildern.</p></div>
+    <div class="plakat neu v2 koll pa"><img class="logo" src="../img/logo_ksf.svg" alt="Mmaah! Korean Street Food"><div class="zeile"><span class="c-o">Sorry,</span><br><span class="c-w">an alle.</span></div><div class="k-raster"><div class="k-zelle"><span class="k-alt">Currywurst</span><img src="../img/v2_bites.webp" alt="Boneless Bites"><span class="k-neu"><b>Boneless Bites</b> 6,90 €</span></div><div class="k-zelle"><span class="k-alt">Döner</span><img src="../img/v2_bbqmix.webp" alt="BBQ Mix"><span class="k-neu"><b>BBQ Mix</b> 10,90 €</span></div><div class="k-zelle"><span class="k-alt">Pizza</span><img src="../img/v2_kcheese.webp" alt="K-Cheese Fries"><span class="k-neu"><b>K-Cheese Fries</b> 3,90 €</span></div><div class="k-zelle"><span class="k-alt">Burger</span><img src="../img/v2_plantbased.webp" alt="Plantbased BBQ"><span class="k-neu"><b>Plantbased BBQ</b> 8,50 €</span></div></div><div class="ps"><div><span>4× neu</span><b>ab 3,90 €</b></div></div><p class="unter">Heute leider Bock auf was Neues.</p></div>
+  </div>
+  <div class="variante">
+    <span class="mono" style="color:var(--o)">Variante 3 · Der Trennungsbrief</span>
+    <h3 class="d">Schluss <span class="o">gemacht.</span></h3>
+    <p>Jedes Plakat ist ein kurzer Trennungsbrief an den Klassiker, unterschrieben vom Mittag, vom Hunger, vom Feierabend, vom Konto. Im Store liegt derselbe Brief als Karte zum Ankreuzen. Wer seine Karte unter <b>#SorryAn</b> postet, macht mit, die besten Briefe kommen als nächstes Motiv an die Wand. Die Kampagne schreibt sich so selbst weiter.</p>
+  </div>
+  <div class="serie-reihe">
+      <div class="plakat neu v3 pa"><img class="logo" src="../img/logo_ksf.svg" alt="Mmaah! Korean Street Food"><div class="zeile"><span class="c-o">Sorry,</span><br><span class="c-w">Currywurst.</span></div><div class="brief"><span class="kreuz">✕</span><b>Liebe Currywurst,</b><span>es liegt nicht an dir. Ich hab jemand Neues. Sieben Stück, knusprig.</span><i>Dein Mittag</i></div><div class="prod"><img class="f" src="../img/v2_bites.webp" alt="Boneless Bites"><div class="ps"><div><span>Korean Fried Chicken</span><b>6,90 €</b></div></div></div><p class="unter"><em>#SorryAn</em> Heute leider Bock auf was Neues.</p></div>
+      <div class="plakat neu v3 po"><img class="logo" src="../img/logo_ksf_weiss.svg" alt="Mmaah! Korean Street Food"><div class="zeile"><span class="c-w">Sorry,</span><br><span class="c-p">Döner.</span></div><div class="brief"><span class="kreuz">✕</span><b>Lieber Döner,</b><span>wir hatten schöne Nächte. Aber der BBQ Mix hat Rind und Hähnchen.</span><i>Dein Hunger</i></div><div class="prod"><img class="f" src="../img/v2_bbqmix.webp" alt="BBQ Mix"><div class="ps"><div><span>BBQ Mix</span><b>10,90 €</b></div></div></div><p class="unter"><em>#SorryAn</em> Probier Mmaah was Neues!</p></div>
+      <div class="plakat neu v3 pw"><img class="logo" src="../img/logo_ksf.svg" alt="Mmaah! Korean Street Food"><div class="zeile"><span class="c-o">Sorry,</span><br><span class="c-p">Pizza.</span></div><div class="brief"><span class="kreuz">✕</span><b>Liebe Pizza,</b><span>du warst immer für mich da. Aber diese Käsesauce zieht Fäden.</span><i>Dein Feierabend</i></div><div class="prod"><img class="f" src="../img/v2_kcheese.webp" alt="K-Cheese Fries"><div class="ps"><div><span>K‑Cheese Fries</span><b>3,90 €</b></div></div></div><p class="unter"><em>#SorryAn</em> Heute leider Bock auf was Neues.</p></div>
+      <div class="plakat neu v3 pa"><img class="logo" src="../img/logo_ksf.svg" alt="Mmaah! Korean Street Food"><div class="zeile"><span class="c-w">Sorry,</span><br><span class="c-b">Burger.</span></div><div class="brief"><span class="kreuz">✕</span><b>Lieber Burger,</b><span>du bist mir zu teuer geworden. Ich nehm jetzt Plantbased BBQ.</span><i>Dein Konto</i></div><div class="prod"><img class="f" src="../img/v2_plantbased.webp" alt="Plantbased BBQ"><div class="ps"><div><span>Plantbased BBQ</span><b>8,50 €</b></div></div></div><p class="unter"><em>#SorryAn</em> Probier Mmaah was Neues!</p></div>
+  </div>
+  <div class="koll-block">
+    <div class="koll-text"><span class="mono" style="color:var(--o)">Variante 3 · Die Karte zum Ankreuzen</span><h3 class="d">Ankreuzen.<br><span class="o">Posten.</span></h3><p>Das Sammelplakat ist gleichzeitig die Vorlage für die Karte am Tresen: Klassiker ankreuzen, Foto machen, unter #SorryAn posten. Ob es dafür ein Extra gibt, entscheidet Mmaah.</p></div>
+    <div class="plakat neu koll v3 pa"><img class="logo" src="../img/logo_ksf.svg" alt="Mmaah! Korean Street Food"><div class="zeile"><span class="c-o">Schluss</span><br><span class="c-w">gemacht.</span></div><p class="k-frage">Ich trenne mich von:</p><div class="k-raster"><div class="k-zelle"><span class="k-alt"><i class="box">✕</i>Currywurst</span><img src="../img/v2_bites.webp" alt="Boneless Bites"><span class="k-neu"><b>Boneless Bites</b> 6,90 €</span></div><div class="k-zelle"><span class="k-alt"><i class="box">✕</i>Döner</span><img src="../img/v2_bbqmix.webp" alt="BBQ Mix"><span class="k-neu"><b>BBQ Mix</b> 10,90 €</span></div><div class="k-zelle"><span class="k-alt"><i class="box">✕</i>Pizza</span><img src="../img/v2_kcheese.webp" alt="K-Cheese Fries"><span class="k-neu"><b>K-Cheese Fries</b> 3,90 €</span></div><div class="k-zelle"><span class="k-alt"><i class="box">✕</i>Burger</span><img src="../img/v2_plantbased.webp" alt="Plantbased BBQ"><span class="k-neu"><b>Plantbased BBQ</b> 8,50 €</span></div></div><div class="ps"><div><span>Ankreuzen.</span><b>Posten.</b></div></div><p class="unter"><em>#SorryAn</em> Karte am Tresen ankreuzen.</p></div>
+  </div>
+  <p class="serie-text">Vier Plakate, ein Muster: der Klassiker bekommt eine Absage, Mmaah zeigt das Neue. Mmaah CI mit Logo oben, Headline im Blocksatz, echtes Produkt groß, Preis im Siegel. <a href="../edit/">Plakate im Editor anpassen →</a> <a href="#top">Weiter zum Konzept ↓</a></p>
+</section>
+
+<header class="hero" id="top">
+  <span class="mono">Andreas Version · Kampagnen Strategie · 27.11.2026</span>
+  <img class="hero-bild" src="../img/tray.webp" alt="BBQ Mix auf Reis in der Mmaah Schale">
+  <h1 class="d"><span class="w">Sorry,</span>
+    <span class="wechsel o" id="wechsel" aria-live="polite"><span>Currywurst.</span></span>
+  </h1>
+  <div class="hero-unten">
+    <p>Heute leider Bock auf was Neues. <span class="o">Probier Mmaah was Neues!</span></p>
+    <div class="siegel"><div><small>schon ab</small><b>8,50 €</b></div></div>
+  </div>
+</header>
+
+<!-- BRIEF -->
+<section class="brief" id="brief">
+  <div class="wrap brief-grid">
+    <div class="rv">
+      <span class="mono">01 · Der Auftrag</span>
+      <h2 class="d" style="margin-top:14px">Auf einen <span class="o">Blick</span> klar.</h2>
+    </div>
+    <div class="rv">
+      <p class="zitat">„Wir sind einfach die neue, spannende Fast Food Alternative, die befriedigend, gesünder und leckerer und dabei auch noch preislich super fair ist.“<cite>Andreas Lechle, Co-Founder, Mail „Kampagnen Ideen“ vom 27.11.2026</cite></p>
+      <p class="lead" style="margin-top:30px">Die Aufgabe: eine Botschaft, die auf OOH und Socials immer in dieselbe Kerbe haut. Gut, preiswert, neu und spannend. Gegen die ganze Kategorie Fast Food, nicht gegen eine Marke.</p>
+    </div>
+  </div>
+  <div class="wrap ziele">
+    <div class="rv"><b>Neu &amp; spannend</b>Korean Fast Food ist die Abwechslung zu Currywurst, Döner, Pizza, Burger. Neugier ist der Kaufgrund.</div>
+    <div class="rv"><b>Satt &amp; lecker</b>Mouthwatering zuerst. Das Essen muss so aussehen, dass dir das Wasser im Mund zusammenläuft.</div>
+    <div class="rv"><b>Fair im Preis</b>Ab 8,50 € für ein Reisgericht. Im selben Preisfeld wie die Klassiker, also kein Risiko.</div>
+  </div>
+</section>
+
+<!-- RESEARCH -->
+<section class="research" id="research">
+  <div class="wrap">
+    <span class="mono rv">02 · Research</span>
+    <h2 class="d rv">Der Markt <span class="o">will</span> was Neues.</h2>
+    <p class="lead rv">Was die Zahlen sagen, bevor wir Plakate machen. Alle Werte mit Quelle, Stand November 2026.</p>
+    <div class="fakten" id="fakten"><div class="fakt rv"><b>7,11 €</b><p>kostete ein Döner 2025 im Schnitt, 2021 waren es 4,85 €. Plus 47 %. Der Klassiker ist kein Billigessen mehr, Mmaah ab 8,50 € spielt im selben Feld.</p><a href="https://www.tageskarte.io/gastronomie/detail/doener-bleibt-trotz-hoher-preise-gefragt.html" target="_blank" rel="noopener">YouGov Kaufpanel via tageskarte.io</a></div><div class="fakt rv"><b>+194 %</b><p>mehr Bestellungen koreanischer Küche zum Vorjahr, das stärkste Plus aller Küchen bei Lieferando.</p><a href="https://www.tageskarte.io/gastronomie/detail/lieferando-report-2025-so-hat-deutschland-im-vergangenen-jahr-bestellt.html" target="_blank" rel="noopener">Lieferando Report 2025 via tageskarte.io</a></div><div class="fakt rv"><b>8,03 €</b><p>durchschnittlicher Dönerpreis bei Lieferando im März 2025 (2024: 7,53 €). In Karlsruhe 9,75 €.</p><a href="https://www.tageskarte.io/gastronomie/detail/wo-es-die-guenstigsten-doener-gibt.html" target="_blank" rel="noopener">tageskarte.io</a></div><div class="fakt rv"><b>48 %</b><p>der Deutschen kaufen High Protein Produkte, das Kaufvolumen wuchs um 39,1 %. Fitness ist Massenmarkt.</p><a href="https://yougov.com/de-de/artikel/55076-high-protein-ist-vom-fitness-zum-massenmarkt-geworden" target="_blank" rel="noopener">YouGov 2026</a></div><div class="fakt rv"><b>73 %</b><p>der Gamer in Westeuropa essen oder trinken beim Spielen, weltweit 80 %.</p><a href="https://gamedevreports.substack.com/p/newzoo-how-gamers-consume-food-and" target="_blank" rel="noopener">Newzoo</a></div><div class="fakt rv"><b>3 Mrd. €</b><p>Außenwerbung in Deutschland 2024, erstmals darüber. DOOH wuchs um 19 %.</p><a href="https://lebensmittelpraxis.de/industrie-aktuell/42877-werbemarkt-aussenwerbung-knackt-3-milliarden-euro-marke.html" target="_blank" rel="noopener">FAW via Lebensmittel Praxis</a></div><div class="fakt rv"><b>+15,9 %</b><p>Umsatz im ersten Jahr für Snickers mit einer einzigen Mechanik über viele Motive. Genau das ist unser „Sorry, …“.</p><a href="https://ipa.co.uk/knowledge/case-studies/snickers-you-re-not-you-when-you-re-hungry/" target="_blank" rel="noopener">IPA Case Study</a></div><div class="fakt rv"><b>17,36 Mrd. €</b><p>Umsatz der Top 100 Gastronomie 2024, mehr als die Hälfte aus Quick Service. Der Kuchen ist groß, die Großen wachsen langsam (Top 10 nur +1,6 %).</p><a href="https://dfv.de/ueber-uns/presse/pressemitteilungen-138" target="_blank" rel="noopener">dfv Top 100</a></div></div>
+    <div class="insight">
+      <div class="rv">
+        <span class="mono g">Das Insight</span>
+        <h3 class="d" style="margin:14px 0 22px">Der <span class="b">Safe</span> Explorer.</h3>
+        <p class="lead">Die meisten wollen Neues probieren, aber ohne Risiko. Nicht zu teuer, nicht zu fremd, nicht zu lange warten. Genau da sitzt Mmaah: koreanischer Geschmack in einer Form, die jeder kennt. Schale, Bucket, Pommes, auf die Hand.</p>
+        <p class="klein" style="margin-top:16px">Darum zeigt jede Kampagne drei Dinge gleichzeitig: das Essen groß, den Preis klein aber sichtbar, und einen Satz, der den Wechsel leicht macht.</p>
+      </div>
+      <div class="bild rv"><img src="../img/gaeste.webp" alt="Gäste essen bei Mmaah" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<!-- IDEE -->
+<section class="idee" id="idee">
+  <div class="wrap">
+    <span class="mono rv">03 · Die Plattform</span>
+    <h2 class="d rv" style="margin-top:18px">Probier<br><span class="pl">Mmaah</span><br>was Neues!</h2>
+    <p class="lead rv">Ein Satz für alles. Er steht unter jedem Plakat, am Ende jedes Reels, auf der Schale. Das Wortspiel macht aus dem Markennamen ein „mal“, und genau das ist die Einladung: einmal wechseln, dann bleiben.</p>
+    <div class="saeulen">
+      <div class="saeule rv"><span class="mono">Der Moment</span><b>Sorry, Klassiker.</b><p>Wir trennen uns charmant von dem, was du immer isst. Kein Bashing, nur Lust auf was Neues.</p></div>
+      <div class="saeule rv"><span class="mono">Der Beweis</span><b>Preis gegen Preis.</b><p>Ab 8,50 € für Reis, Fleisch, Salat und Sauce. Der Preis nimmt das letzte Risiko raus.</p></div>
+      <div class="saeule rv"><span class="mono">Die Menschen</span><b>Mmaah geht immer.</b><p>Gamer, Gym, Büro, Eltern, K-Pop Fans. Jede Zielgruppe bekommt ihren eigenen Grund, heute zu wechseln.</p></div>
+    </div>
+    <div class="endline rv"><img src="../img/logo.svg" alt="Mmaah!"><span>Probier Mmaah was Neues!</span></div>
+  </div>
+</section>
+
+<!-- ANGLES -->
+<section class="angles" id="angles">
+  <div class="angles-kopf wrap">
+    <span class="mono rv">04 · Fünf Angles, eine Kerbe</span>
+    <h2 class="d rv">Fünf Wege<br>zum <span class="o">Wechsel.</span></h2>
+    <p class="lead rv" style="margin-top:24px">Alle Ideen aus Andreas' Mail, ausgebaut zu Kampagnen mit Hook, Zielgruppe, Kanal und Beispiel. Jede endet gleich: Probier Mmaah was Neues!</p>
+  </div>
+
+  <article class="angle a1">
+    <div class="angle-bild"><img src="../img/bulgogi.webp" alt="Bul Gogi auf Reis" loading="lazy"><div class="ueber d">Sorry,<br><span class="o">Döner.</span></div></div>
+    <div class="angle-text rv">
+      <span class="nr">01</span>
+      <span class="mono o">Hero Kampagne · OOH und Social</span>
+      <h3 class="d">Sorry, Klassiker.</h3>
+      <p class="lead">Eine Trennungsserie. Jedes Motiv entschuldigt sich bei einem anderen Fast Food Klassiker, daneben ein Mmaah Gericht, das so gut aussieht, dass man die Entschuldigung sofort versteht.</p>
+      <ul>
+        <li><span>Headline</span>SORRY, CURRYWURST. / SORRY, DÖNER. / SORRY, PIZZA. / SORRY, BURGER.</li>
+        <li><span>Subline</span>Heute leider Bock auf was Neues.</li>
+        <li><span>Beweis</span>Siegel „schon ab 8,50 €“ plus Gericht</li>
+        <li><span>Story</span>Echt: Mmaah hat 2012 in einer alten Currywurstbude am Tempelhofer Feld angefangen. Die Entschuldigung kommt also von Insidern.</li>
+        <li><span>Kanal</span>Großfläche, City Light, Bauzaun Reihe, Feed, Story, Reel</li>
+      </ul>
+      <div class="hooks"><em>„Wir müssen reden, Currywurst.“</em><em>„Es liegt nicht an dir. Es liegt am Bul Gogi.“</em><em>„Wir können Freunde bleiben.“</em></div>
+    </div>
+  </article>
+
+  <article class="angle a2">
+    <div class="angle-bild"><img src="../img/bites_rot.webp" alt="Boneless Bites" loading="lazy"><div class="ueber d">Echt<br><span class="pl">jetzt?</span></div></div>
+    <div class="angle-text rv">
+      <span class="nr">02</span>
+      <span class="mono">Preis Angle · Abverkauf</span>
+      <h3 class="d">Echt jetzt?</h3>
+      <p class="lead">Der Preis als Pointe. Wir fragen, was man woanders für das gleiche Geld bekommt, und zeigen dann, was es bei Mmaah gibt. Preis gegen Preis, ohne eine fremde Marke zu nennen.</p>
+      <ul>
+        <li><span>Headline</span>BURGER FÜR 9,50 €? ECHT JETZT?</li>
+        <li><span>Subline</span>Heute wieder Mmaah. Chi Bap mit Reis und Salat, 9,50 €.</li>
+        <li><span>Beweis</span>Echte Preise aus der Karte, Stand 10.09.2026</li>
+        <li><span>Kanal</span>City Light an Haltestellen, DOOH zur Mittagszeit, Story mit Preis Sticker</li>
+      </ul>
+      <div class="hooks"><em>„Für 9,50 € kriegst du hier eine ganze Mahlzeit.“</em><em>„Rechne mal nach.“</em><em>„8,50 €. Mehr sag ich nicht.“</em></div>
+    </div>
+  </article>
+
+  <article class="angle a3">
+    <div class="angle-bild"><img src="../img/lemonade.webp" alt="Blue Lemonade" loading="lazy"><div class="ueber d">K-Pop für<br>den <span class="g">Gaumen.</span></div></div>
+    <div class="angle-text rv">
+      <span class="nr">03</span>
+      <span class="mono">Kultur Angle · Gen Z</span>
+      <h3 class="d">K-Pop für den Gaumen.</h3>
+      <p class="lead">K-Pop, K-Drama, K-Beauty. Korea ist für eine ganze Generation längst Popkultur. Mmaah ist die Version davon, die man essen kann. Bunt, laut, zum Teilen.</p>
+      <ul>
+        <li><span>Headline</span>K-POP FÜR DEN GAUMEN. AB 8,50 €.</li>
+        <li><span>Visual</span>Fan im Bühnenlook mit Lightstick in der einen, Boneless Bite in der anderen Hand (Higgsfield, siehe Shotliste)</li>
+        <li><span>Aktion</span>Bias Bucket: Fans wählen ihre Sauce wie ihren Bias. Comeback Days mit Playlist im Store</li>
+        <li><span>Kanal</span>TikTok, Instagram Reels, Creator aus der K-Pop Szene (mit Kennzeichnung)</li>
+      </ul>
+      <div class="hooks"><em>„Mein Bias ist Soy Garlic.“</em><em>„Comeback Day = Mmaah Day.“</em><em>„Fanchant, aber für Bites.“</em></div>
+    </div>
+  </article>
+
+  <article class="angle a4">
+    <div class="angle-bild"><img src="../img/staebchen.webp" alt="Bul Gogi an Stäbchen" loading="lazy" style="object-fit:contain;background:#111"><div class="ueber d w">For your<br><span class="o">gains.</span></div></div>
+    <div class="angle-text rv">
+      <span class="nr">04</span>
+      <span class="mono o">Fitness Angle · Gym</span>
+      <h3 class="d">Sorry, Hähnchen mit Reis.</h3>
+      <p class="lead">Die Gym Crowd isst sowieso Reis und Fleisch. Nur meistens trocken aus der Box. Wir zeigen die Version mit Geschmack. Bulgogi statt Brokkoli.</p>
+      <ul>
+        <li><span>Headline</span>SORRY, MEAL PREP. FOR YOUR GAINS.</li>
+        <li><span>Visual</span>Sportlerin nach dem Training, die sich genüsslich Bul Gogi gönnt (Higgsfield, siehe Shotliste)</li>
+        <li><span>Achtung</span>„100 % Natural Beef“ nur mit Nachweis von Mmaah. Keine Gesundheits Versprechen, kein „gesund“</li>
+        <li><span>Kanal</span>Gym Kooperationen in Store Nähe, Fitness Creator, Story Umfrage „Cheat oder Clean?“</li>
+      </ul>
+      <div class="hooks"><em>„Leg Day verdient Bul Gogi.“</em><em>„Meal Prep, aber mit Geschmack.“</em><em>„Reis. Fleisch. Fertig.“</em></div>
+    </div>
+  </article>
+
+  <article class="angle a5">
+    <div class="angle-bild"><img src="../img/bucket.webp" alt="Mixed Bucket" loading="lazy"><div class="ueber d">Mmaah geht<br><span class="o">immer.</span></div></div>
+    <div class="angle-text rv">
+      <span class="nr">05</span>
+      <span class="mono o">Alltag Angle · Gamer, Eltern, Büro</span>
+      <h3 class="d">Mmaah geht immer.</h3>
+      <p class="lead">Schnell, lecker, kein schlechtes Gewissen beim Preis. Drei Alltagsmomente, drei Motive, eine Zeile.</p>
+      <ul>
+        <li><span>Gamer</span>„Ranked Match. Kein Pausenknopf.“ Bucket neben dem Controller, bestellt über die App</li>
+        <li><span>Eltern</span>„Kochen? Heute nicht.“ Kids Meal und Mandu Bap für alle (Kids Meal nie direkt an Kinder bewerben)</li>
+        <li><span>Büro</span>„Mittagspause: 30 Minuten. Reicht.“ Bowl auf dem Schreibtisch, Pick up per App</li>
+        <li><span>Kanal</span>DOOH nach Tageszeit, Twitch und Discord Kooperationen, Lieferando und App Banner</li>
+      </ul>
+      <div class="hooks"><em>„GG. Jetzt Bites.“</em><em>„Heute kocht Mmaah.“</em><em>„Meeting verschoben. Mmaah nicht.“</em></div>
+    </div>
+  </article>
+</section>
+
+<!-- PREIS -->
+<section class="preis" id="preis">
+  <div class="wrap">
+    <span class="mono rv">05 · Preis gegen Preis</span>
+    <h2 class="d rv">Was kriegst<br>du für <span class="o">dein Geld?</span></h2>
+    <p class="lead rv" style="margin-top:24px">So funktioniert der Preis Angle auch als Tool auf der Website oder als Story Sticker. Schieb das Budget, sieh, was bei Mmaah drin ist. Alle Preise aus der offiziellen Karte vom 10.09.2026, Standorte können abweichen.</p>
+    <div class="rechner rv">
+      <div>
+        <span class="mono g">Dein Budget fürs Mittagessen</span>
+        <div class="rechner-wert" id="budgetWert">9,50 €</div>
+        <input type="range" id="budget" min="5" max="12" step="0.5" value="9.5" aria-label="Budget in Euro">
+        <p style="margin-top:18px;font-weight:700;font-size:clamp(18px,1.5vw,24px)" id="budgetText"></p>
+      </div>
+      <div class="gerichte" id="gerichte"></div>
+    </div>
+  </div>
+</section>
+
+<!-- OOH -->
+<section class="ooh" id="ooh">
+  <div class="wrap">
+    <span class="mono rv">06 · Out of Home</span>
+    <h2 class="d rv">Die <span class="o">Wand</span> redet.</h2>
+    <p class="lead rv">Die Serie als Bauzaun Reihe. Nebeneinander gehängt erzählt sie die Trennung, einzeln funktioniert jedes Motiv für sich. Nur genehmigte Flächen. Wisch nach rechts.</p>
+    <div class="wand" id="wand">
+      <div class="plakat neu pa"><img class="logo" src="../img/logo_ksf.svg" alt="Mmaah! Korean Street Food"><div class="zeile"><span class="c-o">Sorry,</span><br><span class="c-w">Currywurst.</span></div><div class="prod"><img class="f" src="../img/p_bites.webp" alt="Boneless Bites mit Sauce"><div class="ps"><div><span>Korean Fried Chicken</span><b>6,90 €</b></div></div></div><p class="unter">Probier Mmaah was Neues!</p></div>
+      <div class="plakat neu po"><img class="logo" src="../img/logo_ksf_weiss.svg" alt="Mmaah! Korean Street Food"><div class="zeile"><span class="c-w">Sorry,</span><br><span class="c-p">Döner.</span></div><div class="prod"><img class="f" src="../img/p_bbqmix.webp" alt="BBQ Mix mit Rind, Hähnchen und Salat"><div class="ps"><div><span>BBQ Mix</span><b>10,90 €</b></div></div></div><p class="unter">Probier Mmaah was Neues!</p></div>
+      <div class="plakat neu pw"><img class="logo" src="../img/logo_ksf.svg" alt="Mmaah! Korean Street Food"><div class="zeile"><span class="c-o">Sorry,</span><br><span class="c-p">Pizza.</span></div><div class="prod"><img class="f" src="../img/p_kcheese.webp" alt="K-Cheese Fries mit Käsesauce"><div class="ps"><div><span>K‑Cheese Fries</span><b>3,90 €</b></div></div></div><p class="unter">Probier Mmaah was Neues!</p></div>
+      <div class="plakat neu pa"><img class="logo" src="../img/logo_ksf.svg" alt="Mmaah! Korean Street Food"><div class="zeile"><span class="c-w">Sorry,</span><br><span class="c-b">Burger.</span></div><div class="prod"><img class="f" src="../img/p_bulgogi.webp" alt="Bul Gogi mit Rind, Reis und Salat"><div class="ps"><div><span>Bul Gogi</span><b>10,50 €</b></div></div></div><p class="unter">Probier Mmaah was Neues!</p></div>
+    </div>
+    <div class="stadt">
+      <figure class="cl rv">
+        <img src="../img/fassade.webp" alt="Straße bei Nacht" loading="lazy">
+        <div class="box"><div class="plakat pa"><div class="zeile w" style="font-size:17cqi">Sorry,<br><span class="o">Döner.</span></div><img class="f" src="../img/tray.webp" alt="" style="bottom:20%"><div class="fuss"><img src="../img/logo.svg" alt="Mmaah!"><small>ab 8,50 €</small></div></div></div>
+        <figcaption>City Light Poster an der Haltestelle, abends hinterleuchtet. Montage zur Ansicht.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL -->
+<section class="social" id="social">
+  <div class="wrap">
+    <span class="mono rv">07 · Socials</span>
+    <h2 class="d rv">Gleiche Kerbe.<br><span class="pl">Andere</span> Bühne.</h2>
+    <p class="lead rv">Auf TikTok und Reels haben bei Mmaah Menschen und Straße bisher besser funktioniert als reine Deal Posts (eigene Auswertung des Kanals). Darum sind die Formate Geschichten mit Gesichtern, der Preis kommt als Pointe.</p>
+    <div class="phones">
+      <div class="phone rv">
+        <div class="screen"><img src="../img/bites.webp" alt="" loading="lazy"><div class="ol"></div>
+          <div class="hook">Ich muss mit dir reden, <mark>Currywurst.</mark></div>
+          <div class="ui"><i></i>12K<i></i>890<i></i>Teilen</div>
+          <div class="cap"><b>@mmaah_eatkorean</b>Es liegt nicht an dir. Es liegt an Soy Garlic. Probier Mmaah was Neues!</div></div>
+        <div class="phone-text"><h4>Der Trennungs Anruf</h4><p>Serie, 15 bis 20 s. Jemand macht am Telefon Schluss mit seinem Stamm Imbiss.</p><ol><li>Close Up, ernstes Gesicht, Handy am Ohr</li><li>„Ich hab jemand Neues kennengelernt.“</li><li>Schnitt: Bite knackt in Zeitlupe</li><li>Preis Sticker ab 8,50 €, Endline</li></ol></div>
+      </div>
+      <div class="phone rv">
+        <div class="screen" style="background:var(--o)"><div class="dreh"><div><div class="d w">Blind<br><span class="pl">Swap.</span></div><p style="margin-top:14px;font-weight:700">Straße, Augenbinde,<br>ehrliche Reaktion</p></div></div>
+          <div class="ui"><i></i>48K<i></i>2,1K<i></i>Teilen</div>
+          <div class="cap"><b>@mmaah_eatkorean</b>Wir tauschen dein Mittagessen. Du darfst entscheiden.</div></div>
+        <div class="phone-text"><h4>Der Tausch</h4><p>Street Experiment, das Format mit dem stärksten Treffer des Kanals. Passanten mit Imbiss Tüte dürfen gegen ein Mmaah Gericht tauschen.</p><ol><li>„Was hast du da? Tauschen wir?“</li><li>Erster Biss, echte Reaktion</li><li>Auflösung mit Preis</li></ol></div>
+      </div>
+      <div class="phone rv">
+        <div class="screen"><img src="../img/gangnam.webp" alt="" loading="lazy"><div class="ol"></div>
+          <div class="hook">9,50 €.<br><mark>Echt jetzt?</mark></div>
+          <div class="ui"><i></i>7K<i></i>310<i></i>Teilen</div>
+          <div class="cap"><b>@mmaah_eatkorean</b>Was kriegst du woanders dafür? Wir zeigen's dir.</div></div>
+        <div class="phone-text"><h4>Der Preis Check</h4><p>Ein Creator geht mit 10 € los und zeigt, was er bei Mmaah dafür bekommt. Nur Mmaah Produkte im Bild, der Vergleich steht im Text.</p></div>
+      </div>
+      <div class="phone rv">
+        <div class="screen" style="background:var(--p)"><img src="../img/sitz.webp" alt="" loading="lazy" style="opacity:.55"><div class="ol"></div>
+          <div class="hook">POV: Ranked Match,<br><mark>kein Pausenknopf.</mark></div>
+          <div class="ui"><i></i>21K<i></i>1,3K<i></i>Teilen</div>
+          <div class="cap"><b>@mmaah_eatkorean</b>Bites sind einhändig essbar. Wir sagen nur: GG.</div></div>
+        <div class="phone-text"><h4>Mmaah geht immer</h4><p>POV Reihe für Gamer, Eltern, Büro. Jede Folge ein Alltagsmoment, am Ende immer derselbe Satz.</p></div>
+      </div>
+    </div>
+    <p class="klein" style="margin-top:22px">Zahlen in den Handys sind Platzhalter für die Ansicht, keine echten Werte.</p>
+  </div>
+</section>
+
+<!-- ROLLOUT -->
+<section class="rollout" id="rollout">
+  <div class="wrap">
+    <span class="mono rv">08 · Rollout</span>
+    <h2 class="d rv">Erst laut.<br>Dann <span class="o">oft.</span></h2>
+    <div class="phasen">
+      <div class="phase rv"><span class="mono">Woche 1 bis 2</span><b>Teaser</b><ul><li>Bauzaun Reihe „Sorry, …“ ohne Auflösung, nur Logo</li><li>Trennungs Anruf Folge 1 und 2</li><li>Story Umfrage: „Von wem trennst du dich?“</li></ul></div>
+      <div class="phase rv"><span class="mono">Woche 3 bis 6</span><b>Launch</b><ul><li>Großfläche und City Light mit Preis Siegel</li><li>Blind Swap in 3 Städten</li><li>Creator Paket Fitness, Gaming, K-Pop</li><li>App Aktion: erste Bestellung „Was Neues“</li></ul></div>
+      <div class="phase rv"><span class="mono">ab Woche 7</span><b>Dauerfeuer</b><ul><li>Endline auf Schale, Screen, Kassenbon</li><li>Monatlich ein neuer „Sorry“ Gegner</li><li>Mmaah geht immer als Wochenreihe</li><li>Eröffnungen Tegel, Oldenburg im selben Look</li></ul></div>
+    </div>
+    <div class="kpis rv">
+      <div><b>7 Posts</b><span>pro Woche stabil auf TikTok und Instagram</span></div>
+      <div><b>2×</b><span>Median Views gegenüber heute als Ziel nach 90 Tagen</span></div>
+      <div><b>App</b><span>Neukunden über den Aktions Code messen</span></div>
+      <div><b>Store</b><span>Frequenz in Wochen mit Plakat gegen ohne Plakat</span></div>
+    </div>
+    <p class="klein" style="margin-top:14px">Ziele sind Annahmen zum Start, keine Zusage. Messung mit eigenem Code je Kanal.</p>
+  </div>
+</section>
+
+<!-- CHECK -->
+<section class="check" id="check">
+  <div class="wrap">
+    <span class="mono rv">09 · Vor dem Druck</span>
+    <h2 class="d rv">Sauber <span class="o">frech.</span></h2>
+    <div class="tab-wrap rv"><table>
+      <tr><th>Punkt</th><th>Regel</th><th>Stand</th></tr>
+      <tr><td>Sorry, Currywurst / Döner / Pizza / Burger</td><td>Kategorie, keine fremde Marke. Klassiker nur im Text, nie im Bild</td><td><span class="amp gr"></span>passt</td></tr>
+      <tr><td>„Burger für 9,50 €?“</td><td>Rhetorische Frage zur Kategorie, kein Vergleich mit einer Marke. Vom Anwalt bestätigen lassen</td><td><span class="amp ge"></span>prüfen</td></tr>
+      <tr><td>„schon ab 8,50 €“</td><td>Korean Katsu, Mandu Bap, Plantbased BBQ laut Karte 10.09.2026. Standort Abweichungen beachten</td><td><span class="amp gr"></span>passt</td></tr>
+      <tr><td>„gesünder“, „kein schlechtes Gewissen“</td><td>Health Claims Verordnung: kein „gesund“. Wir sagen „satt“, „frisch im Geschmack“, „fair“</td><td><span class="amp ro"></span>nicht nutzen</td></tr>
+      <tr><td>„100 % Natural Beef / Chicken“</td><td>Nur mit Nachweis von Mmaah (Lieferant, Spezifikation)</td><td><span class="amp ge"></span>Nachweis fehlt</td></tr>
+      <tr><td>KI Personen (K-Pop Fan, Sportlerin, Gamer)</td><td>Kennzeichnung als KI, echte Produkte nicht schöner machen. Besser: echter Dreh mit Creatorn</td><td><span class="amp ge"></span>Freigabe</td></tr>
+      <tr><td>Creator</td><td>Jede Gegenleistung heißt „Werbung“ plus Plattform Funktion</td><td><span class="amp gr"></span>im Briefing</td></tr>
+      <tr><td>Plakatflächen</td><td>Nur gebuchte, genehmigte Flächen. Look darf Wild Posting sein, die Fläche nicht</td><td><span class="amp gr"></span>passt</td></tr>
+    </table></div>
+  </div>
+</section>
+
+<!-- SHOTS -->
+<section class="shots" id="shots">
+  <div class="wrap">
+    <span class="mono rv">10 · Shotliste Higgsfield</span>
+    <h2 class="d rv">Die <span class="o">Gesichter</span> kommen noch.</h2>
+    <p class="lead rv">Die Food Bilder auf dieser Seite sind die Mmaah Editorial Motive aus dem Gesamtboard. Für die Personen Motive liegen die Prompts fertig bereit. Sie laufen über Higgsfield mit dem echten Mmaah Produktfoto als Referenz, sobald Credits da sind. Alternative und besser für Vertrauen: echter Dreh mit Creatorn.</p>
+    <div class="shotgrid" id="shotgrid"></div>
+  </div>
+</section>
+
+<!-- ENDE -->
+<section class="ende">
+  <div class="wrap">
+    <div class="kr rv">먹자</div>
+    <h2 class="d rv">Probier<br><span class="pl">Mmaah</span> was<br>Neues!</h2>
+    <ol class="rv">
+      <li>Andreas und Sebastian wählen 2 bis 3 Angles für die erste Welle.</li>
+      <li>Nachweis zu Fleisch und Herkunft, falls „Natural Beef“ rein soll.</li>
+      <li>Flächen buchen: Bauzaun, City Light, DOOH in den Store Städten.</li>
+      <li>Drehtag für Trennungs Anruf und Blind Swap, Creator anfragen.</li>
+      <li>Druckdaten und Social Paket bauen, Freigabe im Cockpit.</li>
+    </ol>
+  </div>
+</section>
+<footer><span>Mmaah! Kampagnen Strategie · Entwurf, nicht freigegeben · Nur zur internen Abstimmung</span><span>Preise: offizielle Karte 10.09.2026 · Bilder: Mmaah Editorial (teils KI) und Store Fotos</span></footer>
+
+<script>
+(()=>{
+// Wortwechsel im Hero
+const w=["Currywurst.","Döner.","Pizza.","Burger.","Meal Prep."];
+const box=document.getElementById("wechsel");let i=0;
+const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const fit=s=>{s.style.fontSize="";const f=box.clientWidth/s.scrollWidth;if(f<1)s.style.fontSize=(f*100-1)+"%"};
+fit(box.querySelector("span"));document.fonts.ready.then(()=>box.querySelectorAll("span").forEach(fit));addEventListener("resize",()=>box.querySelectorAll("span").forEach(fit));
+if(!still)setInterval(()=>{const alt=box.querySelector("span");i=(i+1)%w.length;const neu=document.createElement("span");neu.textContent=w[i];neu.className="rein";box.appendChild(neu);fit(neu);requestAnimationFrame(()=>requestAnimationFrame(()=>{neu.className="";alt.className="raus"}));setTimeout(()=>alt.remove(),600)},2000);
+
+// Reveal
+let offen=[...document.querySelectorAll(".rv,.angle")];
+const zeig=()=>{const g=innerHeight*.92;offen=offen.filter(el=>{if(el.getBoundingClientRect().top<g){el.classList.add("an");return false}return true})};
+addEventListener("scroll",zeig,{passive:true});addEventListener("resize",zeig);zeig();setInterval(zeig,400);
+
+// Fortschritt und aktives Menü
+const fort=document.getElementById("fort"),links=[...document.querySelectorAll(".menu a")];
+addEventListener("scroll",()=>{const h=document.documentElement;fort.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+"%";
+let akt=null;links.forEach(a=>{const s=document.querySelector(a.getAttribute("href"));if(s&&s.getBoundingClientRect().top<innerHeight*.4)akt=a});links.forEach(a=>a.classList.toggle("akt",a===akt))},{passive:true});
+
+// Preis Rechner, Preise aus karte.json (Stand 10.09.2026)
+const K=[["Kids Meal","Galbi oder Mandu Bap",4.9],["Seoul Veggie BBQ","BBQ Fries",7.5],["Hongdae Chicken","BBQ Fries",7.9],["Busan Spicy","BBQ Fries",7.9],["Korean Katsu","auf Reis",8.5],["Mandu Bap","auf Reis, vegan",8.5],["Plantbased BBQ","auf Reis, vegan",8.5],["Gangnam Beef","BBQ Fries",8.9],["6 Bites + K-Fries","Menü",8.9],["Chi Bap","auf Reis",9.5],["Hot Gogi","auf Reis, spicy",9.5],["Chicken Galbi","auf Reis",9.5],["Bul Gogi","auf Reis",10.5],["12 Boneless Bites","",10.9],["BBQ Mix","auf Reis, spicy",10.9]];
+const g=document.getElementById("gerichte"),r=document.getElementById("budget"),wv=document.getElementById("budgetWert"),t=document.getElementById("budgetText");
+g.innerHTML=K.map(k=>`<div class="gericht"><i>${k[2].toFixed(2).replace(".",",")} €</i><b>${k[0]}</b><span>${k[1]}</span></div>`).join("");
+const el=[...g.children];
+function upd(){const v=+r.value;r.style.setProperty("--w",((v-5)/7*100)+"%");wv.textContent=v.toFixed(2).replace(".",",")+" €";let n=0;K.forEach((k,j)=>{const ok=k[2]<=v;el[j].classList.toggle("aus",!ok);if(ok)n++});
+t.textContent=n?`${n} Gerichte von der Karte sind drin. Probier Mmaah was Neues!`:"Da reicht's noch für Melona Eis und Pepero.";}
+r.addEventListener("input",upd);upd();
+
+// Shotliste
+const S=[
+["K-Pop für den Gaumen","Editorial photo of a young woman in a glossy stage outfit with a glowing lightstick in one hand, biting into a crispy Korean fried chicken bite held in the other hand, joyful expression, aubergine colored backdrop with warm orange rim light, shallow depth of field, real food texture, no text, no logos"],
+["For your gains","Photorealistic photo of an athletic woman in gym wear sitting on a bench after training, eating sweet savory marinated beef on rice from a paper food tray with chopsticks, satisfied smile, gym in soft focus behind her, warm natural light, real food, no text"],
+["Ranked Match, kein Pausenknopf","Photorealistic photo from behind a gamer at a desk with RGB monitor glow, headset on, one hand on the controller, the other hand reaching into a paper bucket of Korean fried chicken bites, cozy night room, cinematic light, no readable screen text"],
+["Kochen? Heute nicht.","Photorealistic lifestyle photo of a tired but happy parent on a sofa in the evening, kids out of focus in the background, a paper tray of vegan dumplings on rice on the coffee table, warm lamp light, candid, no text"],
+["Wasser im Mund","Close up portrait of a young man staring at a steaming tray of glazed Korean BBQ beef on rice, mouth slightly open in anticipation, eyes wide, dark aubergine background, orange key light, real food detail, no text"]
+];
+document.getElementById("shotgrid").innerHTML=S.map((s,j)=>`<div class="shot rv an"><span class="mono o">Motiv ${j+1} · Referenz: echtes Mmaah Produktfoto</span><b>${s[0]}</b><code>${s[1]}</code><button data-j="${j}">Prompt kopieren</button></div>`).join("");
+document.getElementById("shotgrid").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;navigator.clipboard?.writeText(S[b.dataset.j][1]).then(()=>{b.textContent="Kopiert";setTimeout(()=>b.textContent="Prompt kopieren",1400)})});
+})();
+</script>
+<script src="../blocksatz.js"></script>
+<script src="../edit/anpassen.js"></script>
+<script src="../edit/plakat_modus.js"></script>
+</body>
+</html>

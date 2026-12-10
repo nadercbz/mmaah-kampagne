@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Plakat Editor · Mmaah Sorry Kampagne</title>
+<link rel="icon" href="../img/logo.svg">
+<link rel="stylesheet" href="editor.css">
+</head>
+<body>
+<a class="skip" href="#haupt">Zum Inhalt springen</a>
+
+<!-- Übersicht (ohne ?a=) -->
+<div id="uebersicht" hidden>
+  <header class="kopf">
+    <img src="../img/logo.svg" alt="Mmaah" class="kopf-logo">
+    <div class="kopf-titel">
+      <h1>Plakat Editor</h1>
+      <p>Sorry Serie, alle drei Varianten. Plakat wählen, Element anklicken, mit den Reglern Position, Größe und Schrift setzen. Änderungen siehst du sofort auch auf der Kampagnenseite in diesem Browser.</p>
+    </div>
+    <a class="knopf leise" href="../v1/#serie">Zur Kampagnenseite</a>
+  </header>
+  <main id="haupt" class="ue-haupt" tabindex="-1">
+    <p class="hinweis">Deine Änderungen speichern sich automatisch in diesem Browser und erscheinen direkt auf der Kampagnenseite. Damit sie für alle live gehen: im Plakat „JSON sichern“ und die Datei an Claude geben.</p>
+    <div id="ue-liste"></div>
+  </main>
+</div>
+
+<!-- Editor (mit ?a=version/name) -->
+<div id="editor" hidden>
+  <header class="leiste">
+    <a class="knopf leise" href="./" aria-label="Zur Übersicht aller Plakate">Übersicht</a>
+    <a class="knopf leise" href="../v1/#serie" target="_blank" rel="noopener">Seite ansehen</a>
+    <div class="leiste-titel">
+      <h1 id="ed-titel">Asset</h1>
+      <span id="ed-meta"></span>
+    </div>
+    <div class="gruppe" role="group" aria-label="Verlauf">
+      <button type="button" class="knopf" id="b-undo" title="Rückgängig (Cmd Z)">Rückgängig</button>
+      <button type="button" class="knopf" id="b-redo" title="Wiederholen (Cmd Shift Z)">Wiederholen</button>
+    </div>
+    <div class="gruppe" role="group" aria-label="Ansicht">
+      <button type="button" class="knopf" id="b-linien" aria-pressed="false">Hilfslinien</button>
+      <button type="button" class="knopf" id="b-grund" title="Hintergrund der Vorschau umschalten">Grund: Karo</button>
+      <button type="button" class="knopf" id="b-zoom" aria-pressed="false">100 %</button>
+    </div>
+    <div class="gruppe" role="group" aria-label="Speichern">
+      <button type="button" class="knopf" id="b-json">JSON sichern</button>
+      <label class="knopf" for="f-json">JSON laden</label>
+      <input type="file" id="f-json" accept="application/json,.json" class="unsichtbar">
+      <button type="button" class="knopf haupt" id="b-png">Als PNG speichern</button>
+    </div>
+  </header>
+
+  <div class="flaeche">
+    <nav class="ebenen" aria-labelledby="ebenen-h">
+      <h2 id="ebenen-h">Elemente</h2>
+      <p class="klein">Klick in der Vorschau wählt das kleinste Element. Esc wählt das übergeordnete.</p>
+      <ul id="liste"></ul>
+    </nav>
+
+    <main id="haupt" class="buehne" tabindex="-1">
+      <div class="buehne-scroll" id="scroll">
+        <div class="rahmen" id="rahmen">
+          <iframe id="vorschau" title="Vorschau des Plakats" tabindex="-1"></iframe>
+          <div class="overlay" id="overlay" aria-hidden="true">
+            <div class="linien" id="linien"></div>
+            <div class="schwebe" id="schwebe"></div>
+            <div class="wahl" id="wahl"><span class="wahl-tag" id="wahl-tag"></span></div>
+          </div>
+        </div>
+      </div>
+      <p class="laden" id="laden" role="status">Plakat wird geladen…</p>
+    </main>
+
+    <aside class="regler" aria-labelledby="regler-h">
+      <h2 id="regler-h">Einstellen</h2>
+      <p id="kein" class="klein">Kein Element gewählt. Element links oder in der Vorschau anklicken.</p>
+      <form id="felder" hidden onsubmit="return false">
+        <p class="gewaehlt" id="gewaehlt"></p>
+        <div class="feld" data-k="x"><label for="r-x">X Versatz</label><input type="range" id="r-x" step="1"><input type="number" id="n-x" step="1" aria-label="X Versatz in Pixel"><span class="einheit">px</span></div>
+        <div class="feld" data-k="y"><label for="r-y">Y Versatz</label><input type="range" id="r-y" step="1"><input type="number" id="n-y" step="1" aria-label="Y Versatz in Pixel"><span class="einheit">px</span></div>
+        <div class="feld" data-k="skala"><label for="r-skala">Skalierung</label><input type="range" id="r-skala" min="0.2" max="3" step="0.01"><input type="number" id="n-skala" min="0.2" max="3" step="0.01" aria-label="Skalierung als Faktor"><span class="einheit">×</span></div>
+        <div class="feld" data-k="dreh"><label for="r-dreh">Drehung</label><input type="range" id="r-dreh" min="-180" max="180" step="0.5"><input type="number" id="n-dreh" min="-180" max="180" step="0.5" aria-label="Drehung in Grad"><span class="einheit">°</span></div>
+        <div class="feld" data-k="schrift"><label for="r-schrift">Schriftgröße</label><input type="range" id="r-schrift" min="0.5" max="2" step="0.01"><input type="number" id="n-schrift" min="0.5" max="2" step="0.01" aria-label="Schriftgröße als Faktor"><span class="einheit">×</span></div>
+        <div class="feld" data-k="deck"><label for="r-deck">Deckkraft</label><input type="range" id="r-deck" min="0" max="1" step="0.01"><input type="number" id="n-deck" min="0" max="1" step="0.01" aria-label="Deckkraft von 0 bis 1"><span class="einheit"></span></div>
+        <div class="feld zeile" data-k="ebene">
+          <label for="n-ebene">Ebene</label>
+          <button type="button" class="knopf klein-k" id="b-hinten" aria-label="Eine Ebene nach hinten">Hinten</button>
+          <input type="number" id="n-ebene" step="1" placeholder="auto" aria-describedby="ebene-hilfe">
+          <button type="button" class="knopf klein-k" id="b-vorn" aria-label="Eine Ebene nach vorn">Vorn</button>
+          <span id="ebene-hilfe" class="unsichtbar">Leer lassen für die ursprüngliche Ebene</span>
+        </div>
+        <div class="feld zeile" data-k="sichtbar">
+          <label class="schalter"><input type="checkbox" id="c-sichtbar"> Sichtbar</label>
+        </div>
+        <div class="aktionen">
+          <button type="button" class="knopf" id="b-eltern">Übergeordnetes wählen</button>
+          <button type="button" class="knopf" id="b-reset">Element zurücksetzen</button>
+        </div>
+        <p class="klein">Pfeiltasten verschieben 1 px, mit Shift 10 px. Ziehen in der Vorschau verschiebt.</p>
+      </form>
+      <div class="unten">
+        <button type="button" class="knopf warn" id="b-alles">Alles zurücksetzen</button>
+        <p class="hinweis">Änderungen speichern sich automatisch in diesem Browser und erscheinen sofort auf der Kampagnenseite. Für alle live: „JSON sichern“ und an Claude geben.</p>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<div id="status" class="status" role="status" aria-live="polite"></div>
+
+<script src="anpassen.js"></script>
+<script src="editor.js"></script>
+</body>
+</html>

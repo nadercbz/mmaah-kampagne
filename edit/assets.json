@@ -1,0 +1,224 @@
+{
+ "assets": [
+  {
+   "id": "p01",
+   "version": "v1",
+   "name": "p01",
+   "titel": "SORRY, CURRYWURST.",
+   "untertitel": "Variante 1",
+   "breite": 840,
+   "hoehe": 1188,
+   "html": "../v1/?plakat=p01",
+   "vorschau": "vorschau/p01.webp"
+  },
+  {
+   "id": "p02",
+   "version": "v1",
+   "name": "p02",
+   "titel": "SORRY, DÖNER.",
+   "untertitel": "Variante 1",
+   "breite": 840,
+   "hoehe": 1188,
+   "html": "../v1/?plakat=p02",
+   "vorschau": "vorschau/p02.webp"
+  },
+  {
+   "id": "p03",
+   "version": "v1",
+   "name": "p03",
+   "titel": "SORRY, PIZZA.",
+   "untertitel": "Variante 1",
+   "breite": 840,
+   "hoehe": 1188,
+   "html": "../v1/?plakat=p03",
+   "vorschau": "vorschau/p03.webp"
+  },
+  {
+   "id": "p04",
+   "version": "v1",
+   "name": "p04",
+   "titel": "SORRY, BURGER.",
+   "untertitel": "Variante 1",
+   "breite": 840,
+   "hoehe": 1188,
+   "html": "../v1/?plakat=p04",
+   "vorschau": "vorschau/p04.webp"
+  },
+  {
+   "id": "p05",
+   "version": "v1",
+   "name": "p05",
+   "titel": "SORRY, AN ALLE.",
+   "untertitel": "Variante 1 · Sammelplakat",
+   "breite": 840,
+   "hoehe": 1188,
+   "html": "../v1/?plakat=p05",
+   "vorschau": "vorschau/p05.webp"
+  },
+  {
+   "id": "b01",
+   "version": "v1",
+   "name": "b01",
+   "titel": "SORRY, CURRYWURST.",
+   "untertitel": "Variante 1 · Version B",
+   "breite": 840,
+   "hoehe": 1188,
+   "html": "../v1/?plakat=b01",
+   "vorschau": "vorschau/b01.webp"
+  },
+  {
+   "id": "b02",
+   "version": "v1",
+   "name": "b02",
+   "titel": "SORRY, DÖNER.",
+   "untertitel": "Variante 1 · Version B",
+   "breite": 840,
+   "hoehe": 1188,
+   "html": "../v1/?plakat=b02",
+   "vorschau": "vorschau/b02.webp"
+  },
+  {
+   "id": "b03",
+   "version": "v1",
+   "name": "b03",
+   "titel": "SORRY, PIZZA.",
+   "untertitel": "Variante 1 · Version B",
+   "breite": 840,
+   "hoehe": 1188,
+   "html": "../v1/?plakat=b03",
+   "vorschau": "vorschau/b03.webp"
+  },
+  {
+   "id": "b04",
+   "version": "v1",
+   "name": "b04",
+   "titel": "SORRY, BURGER.",
+   "untertitel": "Variante 1 · Version B",
+   "breite": 840,
+   "hoehe": 1188,
+   "html": "../v1/?plakat=b04",
+   "vorschau": "vorschau/b04.webp"
+  },
+  {
+   "id": "b05",
+   "version": "v1",
+   "name": "b05",
+   "titel": "SORRY, AN ALLE.",
+   "untertitel": "Variante 1 · Version B · Sammelplakat",
+   "breite": 840,
+   "hoehe": 1188,
+   "html": "../v1/?plakat=b05",
+   "vorschau": "vorschau/b05.webp"
+  },
+  {
+   "id": "p06",
+   "version": "v2",
+   "name": "p06",
+   "titel": "SORRY, CURRYWURST.",
+   "untertitel": "Variante 2",
+   "breite": 840,
+   "hoehe": 1188,
+   "html": "../v1/?plakat=p06",
+   "vorschau": "vorschau/p06.webp"
+  },
+  {
+   "id": "p07",
+   "version": "v2",
+   "name": "p07",
+   "titel": "SORRY, DÖNER.",
+   "untertitel": "Variante 2",
+   "breite": 840,
+   "hoehe": 1188,
+   "html": "../v1/?plakat=p07",
+   "vorschau": "vorschau/p07.webp"
+  },
+  {
+   "id": "p08",
+   "version": "v2",
+   "name": "p08",
+   "titel": "SORRY, PIZZA.",
+   "untertitel": "Variante 2",
+   "breite": 840,
+   "hoehe": 1188,
+   "html": "../v1/?plakat=p08",
+   "vorschau": "vorschau/p08.webp"
+  },
+  {
+   "id": "p09",
+   "version": "v2",
+   "name": "p09",
+   "titel": "SORRY, BURGER.",
+   "untertitel": "Variante 2",
+   "breite": 840,
+   "hoehe": 1188,
+   "html": "../v1/?plakat=p09",
+   "vorschau": "vorschau/p09.webp"
+  },
+  {
+   "id": "p10",
+   "version": "v2",
+   "name": "p10",
+   "titel": "SORRY, AN ALLE.",
+   "untertitel": "Variante 2 · Sammelplakat",
+   "breite": 840,
+   "hoehe": 1188,
+   "html": "../v1/?plakat=p10",
+   "vorschau": "vorschau/p10.webp"
+  },
+  {
+   "id": "p11",
+   "version": "v3",
+   "name": "p11",
+   "titel": "SORRY, CURRYWURST.",
+   "untertitel": "Variante 3",
+   "breite": 840,
+   "hoehe": 1188,
+   "html": "../v1/?plakat=p11",
+   "vorschau": "vorschau/p11.webp"
+  },
+  {
+   "id": "p12",
+   "version": "v3",
+   "name": "p12",
+   "titel": "SORRY, DÖNER.",
+   "untertitel": "Variante 3",
+   "breite": 840,
+   "hoehe": 1188,
+   "html": "../v1/?plakat=p12",
+   "vorschau": "vorschau/p12.webp"
+  },
+  {
+   "id": "p13",
+   "version": "v3",
+   "name": "p13",
+   "titel": "SORRY, PIZZA.",
+   "untertitel": "Variante 3",
+   "breite": 840,
+   "hoehe": 1188,
+   "html": "../v1/?plakat=p13",
+   "vorschau": "vorschau/p13.webp"
+  },
+  {
+   "id": "p14",
+   "version": "v3",
+   "name": "p14",
+   "titel": "SORRY, BURGER.",
+   "untertitel": "Variante 3",
+   "breite": 840,
+   "hoehe": 1188,
+   "html": "../v1/?plakat=p14",
+   "vorschau": "vorschau/p14.webp"
+  },
+  {
+   "id": "p15",
+   "version": "v3",
+   "name": "p15",
+   "titel": "SCHLUSS GEMACHT.",
+   "untertitel": "Variante 3 · Sammelplakat",
+   "breite": 840,
+   "hoehe": 1188,
+   "html": "../v1/?plakat=p15",
+   "vorschau": "vorschau/p15.webp"
+  }
+ ]
+}
